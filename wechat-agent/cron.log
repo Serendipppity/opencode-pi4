@@ -15793,3 +15793,139 @@ push discord summary: 1
 push discord alert: 1
 同步未完成，跳过清理
 同步未完成，跳过清理
+backup: [master 0b4aa3d] Auto-backup: 2026-10-03
+ 2 files changed, 63 insertions(+)
+push: To github.com:Serendipppity/opencode-pi4.git
+   27b3b9b..0b4aa3d  HEAD -> main
+status saved: /home/pi/.cache/backup_status/git_backup.json
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+🖥️ **Pi 健康巡检** 2026-10-03 06:00
+
+✅ **Git**
+- ✅ 昨夜文件备份: push OK (2026-10-03)
+- ✅ 未提交变更: 1 | 领先远程: 0
+
+✅ **Syncthing**
+- ✅ systemd --user 服务: active
+- ✅ folder[pi-outbox]: state=idle (sendonly，待同步 68 项忽略)
+
+❌ **系统**
+- ⚠️ 检测到系统重启过（uptime 变小）
+- ✅ 温度: 40.4°C
+- ✅ 内存可用: 6443MB
+- ✅ 磁盘: 20.3%
+- ✅ load15: 0.75
+- ℹ️ uptime: 0天4h24m
+
+✅ **服务存活**
+- ✅ syncthing
+- ✅ kimaki
+- ✅ cron
+
+✅ **模型清单**
+- providers: google, opencode-go | 默认模型: gemini-flash-lite-latest
+- - **brief**: `gemini-3.5-flash-lite` → fb: `gemini-2.5-flash`
+- - **cavecrew-builder、cavecrew-investigator、cavecrew-reviewer、xiabao、xiatiao**: `ox-alpha-free`
+
+❌ **网络**
+- ✅ 内网网关(192.168.1.100): 平均 0.5ms
+- ✅ 国内公网(baidu.com): DNS+TLS 59ms
+- ❌ 墙外(google 204): HTTP 超时 (1651ms)
+
+❌ **Gemini API**
+- ❌ gemini-3.5-flash-lite HTTP 超时 (3938ms)
+[Network Error] (1/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+[Network Error] (2/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+[Network Error] (3/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+[Network Error] (4/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+[Network Error] (5/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+通知发送失败
+push discord summary: 1
+[Network Error] (1/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+[Network Error] (2/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+[Network Error] (3/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+[Network Error] (4/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+[Network Error] (5/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+通知发送失败
+push discord alert: 1
+同步未完成，跳过清理
+同步未完成，跳过清理
+[+] RAW RSS 底稿: /home/pi/agent-workspace/outbox_obsidian/news_archives/raw_rss_2026-10-03_0800.md | LLM 材料 4806 字符
+[!] opencode 诊断: model=默认(brief.md) returncode=1 stdout_len=0 stderr尾: [0m > brief · gemini-3.5-flash-lite [0m [91m[1mError: [0mcertificate is not yet valid 
+[!] 第1次尝试未通过: 缺分区 ## 核心要闻；缺分区 ## 国际风云；缺分区 ## 财经速递；缺分区 ## 科技前沿；缺分区 ## 国内要闻；条数不足(需20条，少于18判失败)
+[!] 30s 退避后重试
+[!] opencode 诊断: model=默认(brief.md) returncode=1 stdout_len=0 stderr尾: [0m > brief · gemini-3.5-flash-lite [0m [91m[1mError: [0mcertificate is not yet valid 
+[!] 第2次尝试未通过: 缺分区 ## 核心要闻；缺分区 ## 国际风云；缺分区 ## 财经速递；缺分区 ## 科技前沿；缺分区 ## 国内要闻；条数不足(需20条，少于18判失败)
+[!] 切换 fallback 模型: google/gemini-2.5-flash
+[!] opencode 诊断: model=google/gemini-2.5-flash returncode=1 stdout_len=0 stderr尾: [91m[1mError: [0m{   "name": "UnknownError",   "data": {     "message": "Unexpected server error. Check server logs for details.",     "ref": "err_68e029de"   } } 
+[!] 第3次尝试未通过: 缺分区 ## 核心要闻；缺分区 ## 国际风云；缺分区 ## 财经速递；缺分区 ## 科技前沿；缺分区 ## 国内要闻；条数不足(需20条，少于18判失败)
+MD_LEN: 10 GEN_OK: False MODEL: google/gemini-2.5-flash
+[Network Error] (1/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+[Network Error] (2/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+[Network Error] (3/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+[Network Error] (4/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+[Network Error] (5/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+通知发送失败
+=== 生成失败，已告警并跳过推送 ===
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+[+] RAW RSS 底稿: /home/pi/agent-workspace/outbox_obsidian/news_archives/raw_rss_2026-10-03_1200.md | LLM 材料 4857 字符
+[!] opencode 诊断: model=默认(brief.md) returncode=1 stdout_len=0 stderr尾: [0m > brief · gemini-3.5-flash-lite [0m [91m[1mError: [0mcertificate is not yet valid 
+[!] 第1次尝试未通过: 缺分区 ## 核心要闻；缺分区 ## 国际风云；缺分区 ## 财经速递；缺分区 ## 科技前沿；缺分区 ## 国内要闻；条数不足(需20条，少于18判失败)
+[!] 30s 退避后重试
+[!] opencode 诊断: model=默认(brief.md) returncode=1 stdout_len=0 stderr尾: [0m > brief · gemini-3.5-flash-lite [0m [91m[1mError: [0mcertificate is not yet valid 
+[!] 第2次尝试未通过: 缺分区 ## 核心要闻；缺分区 ## 国际风云；缺分区 ## 财经速递；缺分区 ## 科技前沿；缺分区 ## 国内要闻；条数不足(需20条，少于18判失败)
+[!] 切换 fallback 模型: google/gemini-2.5-flash
+[!] opencode 诊断: model=google/gemini-2.5-flash returncode=1 stdout_len=0 stderr尾: [91m[1mError: [0m{   "name": "UnknownError",   "data": {     "message": "Unexpected server error. Check server logs for details.",     "ref": "err_8d1d2246"   } } 
+[!] 第3次尝试未通过: 缺分区 ## 核心要闻；缺分区 ## 国际风云；缺分区 ## 财经速递；缺分区 ## 科技前沿；缺分区 ## 国内要闻；条数不足(需20条，少于18判失败)
+MD_LEN: 10 GEN_OK: False MODEL: google/gemini-2.5-flash
+[Network Error] (1/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+[Network Error] (2/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+[Network Error] (3/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+[Network Error] (4/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+[Network Error] (5/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+通知发送失败
+=== 生成失败，已告警并跳过推送 ===
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+正在拉取最新持仓与净值数据...
+[Network Error] (1/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1559879696257253436/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+[Network Error] (2/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1559879696257253436/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+[Network Error] (3/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1559879696257253436/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+[Network Error] (4/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1559879696257253436/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+[Network Error] (5/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1559879696257253436/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+❌ 推送失败
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+[+] RAW RSS 底稿: /home/pi/agent-workspace/outbox_obsidian/news_archives/raw_rss_2026-10-03_2030.md | LLM 材料 4949 字符
+[!] opencode 诊断: model=默认(brief.md) returncode=1 stdout_len=0 stderr尾: [0m > brief · gemini-3.5-flash-lite [0m [91m[1mError: [0mcertificate is not yet valid 
+[!] 第1次尝试未通过: 缺分区 ## 核心要闻；缺分区 ## 国际风云；缺分区 ## 财经速递；缺分区 ## 科技前沿；缺分区 ## 国内要闻；条数不足(需20条，少于18判失败)
+[!] 30s 退避后重试
+[!] opencode 诊断: model=默认(brief.md) returncode=1 stdout_len=0 stderr尾: [0m > brief · gemini-3.5-flash-lite [0m [91m[1mError: [0mcertificate is not yet valid 
+[!] 第2次尝试未通过: 缺分区 ## 核心要闻；缺分区 ## 国际风云；缺分区 ## 财经速递；缺分区 ## 科技前沿；缺分区 ## 国内要闻；条数不足(需20条，少于18判失败)
+[!] 切换 fallback 模型: google/gemini-2.5-flash
+[!] opencode 诊断: model=google/gemini-2.5-flash returncode=1 stdout_len=0 stderr尾: [91m[1mError: [0m{   "name": "UnknownError",   "data": {     "message": "Unexpected server error. Check server logs for details.",     "ref": "err_0650b9b4"   } } 
+[!] 第3次尝试未通过: 缺分区 ## 核心要闻；缺分区 ## 国际风云；缺分区 ## 财经速递；缺分区 ## 科技前沿；缺分区 ## 国内要闻；条数不足(需20条，少于18判失败)
+MD_LEN: 10 GEN_OK: False MODEL: google/gemini-2.5-flash
+[Network Error] (1/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+[Network Error] (2/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+[Network Error] (3/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+[Network Error] (4/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+[Network Error] (5/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate is not yet valid or the system clock is incorrect (_ssl.c:1127)')))
+通知发送失败
+=== 生成失败，已告警并跳过推送 ===
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
