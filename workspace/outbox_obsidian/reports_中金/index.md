@@ -1,5 +1,10 @@
 # 研究源文章索引（新→旧）
 
+- 2026-11-29 | 硅谷科技评论 | Epochal 创始人自掏 1 亿美元：首轮过亿的钱分成两路 | https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513334&idx=1&sn=f290a2020b93db96d815532684d185c1
+- 2026-11-29 | 中金点睛 | 一图读懂｜AI文娱新变局 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247870984&idx=1&sn=3643d0e55722e804c625df5c0b632d79
+- 2026-11-28 | 晚点再听LaterCast | Circleback创始人：8人团队如何用AI做到人均百万美元ARR？丨EO | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489655&idx=1&sn=825161daba8c199d26908ee4a87dbd3e
+- 2026-11-28 | 远川研究所 | 人再笨还当不了英伟达CEO吗？ | https://mp.weixin.qq.com/s?__biz=MzIwMDY2NTgwMA==&mid=2247528214&idx=1&sn=e71fcc97fbd2216da8b42fff01f73efe
+- 2026-11-27 | 中国金融四十人论坛 | PIIE所长Adam POSEN：美国为何失去了本应出现的投资繁荣 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359330&idx=1&sn=7cdb7664aa8b24f10be61b8a715ca5e9
 - 2026-11-27 | 晚点再听LaterCast | Nick Bostrom：为什么超级智能可能终结衰老？丨a16z | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489647&idx=1&sn=90f8ab68632d7d37a6f4793de84a6bd5
 - 2026-11-27 | 硅基观察Pro | 蚂蚁灵波为什么要把机器人导航重新做一遍？ | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494774&idx=1&sn=007dd408b763847287f9c06207bfe7ee
 - 2026-11-27 | 中金点睛 | 中金 | 资产配置：如何应对市场动荡 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247871535&idx=1&sn=15009498c382c33d6538d5676f7311de
