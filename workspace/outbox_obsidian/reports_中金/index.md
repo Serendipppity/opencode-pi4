@@ -1,5 +1,12 @@
 # 研究源文章索引（新→旧）
 
+- 2026-11-30 | 中金点睛 | 中金：中美的AI敞口有多大？ | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247871960&idx=1&sn=957c5bb6cf5f7df69f9e1d223c29fd37
+- 2026-11-30 | 中金点睛 | 中金：影子银行2.0？AI的表外信用创造 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247871960&idx=2&sn=2c50f2faf6bbb05cc1a0bf938896b856
+- 2026-11-30 | 中金点睛 | 中金 | 2026金融稳定报告点评：严控增量、妥处存量、严防“爆雷” | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247871960&idx=3&sn=17649c4bdafbecc1fffe4d2a6a4ac643
+- 2026-11-30 | 中金点睛 | 中金：两个缓冲因素 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247871960&idx=4&sn=885c0dea77c019198b949f758b8937ba
+- 2026-11-29 | 中国金融四十人论坛 | CF40研究 | 剖析双11消费: 表面平淡，暗潮涌动 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359339&idx=1&sn=f3ee3ca925c62881f6bc2caf5efa3258
+- 2026-11-29 | 中国金融四十人论坛 | 锐评 | AI+能源与其他行业的盈利分化会收窄吗？ | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359339&idx=2&sn=94e976aa336171b0bd0310dcb4722565
+- 2026-11-29 | 远川研究所 | 当AI降临中国企业的利润表 | https://mp.weixin.qq.com/s?__biz=MzIwMDY2NTgwMA==&mid=2247528215&idx=1&sn=fabd8ce50c4181ad44b5908986a306ab
 - 2026-11-29 | 硅谷科技评论 | Epochal 创始人自掏 1 亿美元：首轮过亿的钱分成两路 | https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513334&idx=1&sn=f290a2020b93db96d815532684d185c1
 - 2026-11-29 | 中金点睛 | 一图读懂｜AI文娱新变局 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247870984&idx=1&sn=3643d0e55722e804c625df5c0b632d79
 - 2026-11-28 | 晚点再听LaterCast | Circleback创始人：8人团队如何用AI做到人均百万美元ARR？丨EO | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489655&idx=1&sn=825161daba8c199d26908ee4a87dbd3e
