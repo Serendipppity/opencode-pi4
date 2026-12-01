@@ -1,5 +1,12 @@
 # 研究源文章索引（新→旧）
 
+- 2026-12-01 | 中金点睛 | 中金2027年度展望 | 生物医药：创新药械依旧主线，重点关注全球商业化落地 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872374&idx=1&sn=95ba9001d24969207a0346b405978c6d
+- 2026-12-01 | 中金点睛 | 中金 | AI“探电”（17）：垂直供电技术通胀明确，价值量外溢打开国产成长空间 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872374&idx=2&sn=b5a38ed894dd67920736fd010c893215
+- 2026-12-01 | 中金点睛 | 中金 • 全球研究 | 日本经济更新：消费偏弱拖累实际增长，名义经济仍具韧性 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872374&idx=3&sn=219cbd45c250ef7a0046136ebb8504b8
+- 2026-11-30 | 中国金融四十人论坛 | 从 “建” 到 “用”：城市算力网的协同难题与破解路径 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359351&idx=1&sn=3cab9a841e823bc9e6cbf312f21b9a51
+- 2026-11-30 | 中国金融四十人论坛 | 锐评 | 11月PMI：制造业偏弱，基建活动改善 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359351&idx=2&sn=2ec6495cf60b805b832e90edbafd505d
+- 2026-11-30 | 硅基观察Pro | 比短视频上头一万倍！谷歌最新技术曝光，为你打造专属“楚门的世界” | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494779&idx=1&sn=1fd1166840e3e5da37ed5233ed5f955f
+- 2026-11-29 | 晚点再听LaterCast | AI会接管世界吗？我们还有哪些主动权？丨Lenny's Podcast | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489664&idx=1&sn=865ada3c35c016725d7b4acd58f5bb5d
 - 2026-11-30 | 中金点睛 | 中金：中美的AI敞口有多大？ | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247871960&idx=1&sn=957c5bb6cf5f7df69f9e1d223c29fd37
 - 2026-11-30 | 中金点睛 | 中金：影子银行2.0？AI的表外信用创造 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247871960&idx=2&sn=2c50f2faf6bbb05cc1a0bf938896b856
 - 2026-11-30 | 中金点睛 | 中金 | 2026金融稳定报告点评：严控增量、妥处存量、严防“爆雷” | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247871960&idx=3&sn=17649c4bdafbecc1fffe4d2a6a4ac643
