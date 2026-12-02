@@ -1,5 +1,12 @@
 # 研究源文章索引（新→旧）
 
+- 2026-12-02 | 中金点睛 | 中金 | 美国AI调整：出清还是危机？ | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872552&idx=1&sn=6c00f374b495cf0f5cff006249969e26
+- 2026-12-02 | 中金点睛 | 中金 | 人机系列07：物理AI涌现，机器人数据采集新范式 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872552&idx=2&sn=06dbb957471448fca9b627853d8b5078
+- 2026-12-02 | 中金点睛 | 中金 | 能源：供应冲击后的再平衡 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872552&idx=3&sn=538b775c8acff3a9f4809c7c50d95cdf
+- 2026-12-01 | 晚点再听LaterCast | Nothing创始人：如何像经营宗教一样打造品牌？丨David Senra | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489682&idx=1&sn=04936af7a6f71f3a97bbfbe8b9bfa56b
+- 2026-12-01 | 中国金融四十人论坛 | 何东：中国经济增长转型，二次收入分配是关键 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359362&idx=1&sn=036d0777bb45838d6b9f9b3bd685f662
+- 2026-12-01 | 硅基观察Pro | 现在，轮到“卖保险”的收割AI红利了 | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494786&idx=1&sn=2ce1e768888277c2ebaf9032e5f776ba
+- 2026-11-30 | 晚点再听LaterCast | 他是怎样做出月营收40万美元的 App 的？丨Starter Story | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489673&idx=1&sn=5268338ae4f0bf69007e1d8cef4513a6
 - 2026-12-01 | 中金点睛 | 中金2027年度展望 | 生物医药：创新药械依旧主线，重点关注全球商业化落地 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872374&idx=1&sn=95ba9001d24969207a0346b405978c6d
 - 2026-12-01 | 中金点睛 | 中金 | AI“探电”（17）：垂直供电技术通胀明确，价值量外溢打开国产成长空间 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872374&idx=2&sn=b5a38ed894dd67920736fd010c893215
 - 2026-12-01 | 中金点睛 | 中金 • 全球研究 | 日本经济更新：消费偏弱拖累实际增长，名义经济仍具韧性 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872374&idx=3&sn=219cbd45c250ef7a0046136ebb8504b8
