@@ -1,5 +1,13 @@
 # 研究源文章索引（新→旧）
 
+- 2026-12-03 | 中金点睛 | 中金：如何看待海外AI资本开支和股价调整 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872675&idx=1&sn=fb639cf53a8b52a6f1c50bf7b9a0d6ed
+- 2026-12-03 | 中金点睛 | 中金 | AI应用参考（6）：视频模型框架收敛，专业场景及出海带来增量空间 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872675&idx=2&sn=be105138096fb78306bc0e09105404aa
+- 2026-12-03 | 中金点睛 | 中金 | 高速行业与资产研究（1）：从高速行业到投资高速 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872675&idx=3&sn=68fd88fc97b3b4fb83d9ccf962d690bb
+- 2026-12-03 | 中金点睛 | 中金 | 贵金属：静待利率转机 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872675&idx=4&sn=22e8fbaadbf7761d1f35f9a3ff72273a
+- 2026-12-02 | 远川研究所 | 钟睒睒在恨什么 | https://mp.weixin.qq.com/s?__biz=MzIwMDY2NTgwMA==&mid=2247528217&idx=1&sn=65fe1de632f61abff23a56c49adc8fca
+- 2026-12-02 | 晚点再听LaterCast | LinkedIn CEO：找工作时如何让雇主看见你？丨Silicon Valley Girl | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489689&idx=1&sn=5db614110aacc2641f7e00ae914f83bd
+- 2026-12-02 | 硅基观察Pro | AI冲击密码学，比特币的长期风险需要重新定价了 | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494792&idx=1&sn=08eb7bb3fd8bc4dd89b43713399a20c4
+- 2026-12-02 | 中国金融四十人论坛 | 重读巴菲特：有些事情值得慢慢做，有些机会可以错过 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359379&idx=1&sn=ea7c1357e9705eec9776f769285615b4
 - 2026-12-02 | 中金点睛 | 中金 | 美国AI调整：出清还是危机？ | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872552&idx=1&sn=6c00f374b495cf0f5cff006249969e26
 - 2026-12-02 | 中金点睛 | 中金 | 人机系列07：物理AI涌现，机器人数据采集新范式 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872552&idx=2&sn=06dbb957471448fca9b627853d8b5078
 - 2026-12-02 | 中金点睛 | 中金 | 能源：供应冲击后的再平衡 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872552&idx=3&sn=538b775c8acff3a9f4809c7c50d95cdf
