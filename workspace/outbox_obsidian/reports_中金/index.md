@@ -1,5 +1,12 @@
 # 研究源文章索引（新→旧）
 
+- 2026-12-04 | 中金点睛 | 中金2027年度展望 | 传媒：AI重构内容范式，出海、并购与IP价值共振 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872857&idx=1&sn=305381069fdf3579ccf9875f632bee10
+- 2026-12-04 | 中金点睛 | 中金：文本识势，如何挖掘研报中的非结构化行业信号？ | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872857&idx=2&sn=234346daa54e6828ba7a636c6104cc65
+- 2026-12-04 | 中金点睛 | 中金 | AI智道（24）：透视Token价格“通缩” | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872857&idx=3&sn=eb0d62a651b35e467a260b3b9b3ee217
+- 2026-12-03 | 远川研究所 | 第一批AI同事，已经办好入职了 | https://mp.weixin.qq.com/s?__biz=MzIwMDY2NTgwMA==&mid=2247528229&idx=1&sn=f9cc84c80e58d47000d353d2b79885d0
+- 2026-12-03 | 晚点再听LaterCast | 和 Anthropic 的平台工程负责人探讨，2026 年是如何开发软件的？丨The Pragmatic Engineer | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489699&idx=1&sn=f42a1fe5ad2df57ad282eb148f79e3d6
+- 2026-12-03 | 中国金融四十人论坛 | 央行将研究AI对金融稳定的影响，金融AI风险治理何解？ | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359386&idx=1&sn=1a435ba9d970ea8d6dabdf499c9372ba
+- 2026-12-03 | 硅基观察Pro | 警惕OpenAI，成为AI产业下一个“大雷” | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494797&idx=1&sn=145ab57b3f3600b54b4382770c6b1bdf
 - 2026-12-03 | 中金点睛 | 中金：如何看待海外AI资本开支和股价调整 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872675&idx=1&sn=fb639cf53a8b52a6f1c50bf7b9a0d6ed
 - 2026-12-03 | 中金点睛 | 中金 | AI应用参考（6）：视频模型框架收敛，专业场景及出海带来增量空间 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872675&idx=2&sn=be105138096fb78306bc0e09105404aa
 - 2026-12-03 | 中金点睛 | 中金 | 高速行业与资产研究（1）：从高速行业到投资高速 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872675&idx=3&sn=68fd88fc97b3b4fb83d9ccf962d690bb
