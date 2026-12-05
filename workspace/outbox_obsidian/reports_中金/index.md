@@ -1,5 +1,11 @@
 # 研究源文章索引（新→旧）
 
+- 2026-12-05 | 中金点睛 | 一图读懂｜AI Agent发展路径 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872863&idx=1&sn=ad8b7523f17b06174e684f6147425341
+- 2026-12-05 | 中金点睛 | 会议预告 | 2026人形机器人投融资研讨会——共促具身智能产业良性发展 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872989&idx=1&sn=cef0bd51e8d683264084f04d7911090a
+- 2026-12-04 | 晚点再听LaterCast | AI Agent 做营销，已经强到能接手哪些工作？丨Greg Isenberg | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489704&idx=1&sn=d147ffbd46448f37b01d00a887955e18
+- 2026-12-04 | 中国金融四十人论坛 | 读懂金融改革的中国路径｜文末福利 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359404&idx=1&sn=b2432127e59c06971856ca2ce255303e
+- 2026-12-04 | 中国金融四十人论坛 | CF40招聘 | 研究、市场等岗位开放中 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359404&idx=2&sn=6f5deb2574af3c1141eaf0d38c1f2c7b
+- 2026-12-04 | 硅基观察Pro | AI游戏，跑不出下一个“红果” | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494809&idx=1&sn=d8a7fdf9ef8ebc10af95e19877b45bf6
 - 2026-12-04 | 中金点睛 | 中金2027年度展望 | 传媒：AI重构内容范式，出海、并购与IP价值共振 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872857&idx=1&sn=305381069fdf3579ccf9875f632bee10
 - 2026-12-04 | 中金点睛 | 中金：文本识势，如何挖掘研报中的非结构化行业信号？ | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872857&idx=2&sn=234346daa54e6828ba7a636c6104cc65
 - 2026-12-04 | 中金点睛 | 中金 | AI智道（24）：透视Token价格“通缩” | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872857&idx=3&sn=eb0d62a651b35e467a260b3b9b3ee217
