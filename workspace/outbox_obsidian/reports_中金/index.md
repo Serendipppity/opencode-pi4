@@ -1,5 +1,12 @@
 # 研究源文章索引（新→旧）
 
+- 2026-12-07 | 中金点睛 | 中金2027年度展望 | 经济循环：解轭疏壅 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873186&idx=1&sn=e85b77c6118fb4a526099c9429d0b400
+- 2026-12-07 | 中金点睛 | 中金2027年度展望 | 金融工程：向宽而生，待势而动 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873186&idx=2&sn=80570c3ef5cffeadd783febae3cfe6c8
+- 2026-12-07 | 中金点睛 | 中金：弱非农支持联储谨慎加息 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873186&idx=3&sn=e2176556e7a3d1774f28a75411a5d52a
+- 2026-12-07 | 中金点睛 | 中金 |12月行业配置：超跌反弹的窗口期 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873186&idx=4&sn=cfa8c6c1745d8d85f90d70f361a09b75
+- 2026-12-07 | 硅谷科技评论 | General Catalyst 出 5 亿美元不占股份：带债务的钱流向已有收入的 AI 业务 | https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513341&idx=1&sn=265835c708abd73cc8b2c2ce0395a33d
+- 2026-12-06 | 中国金融四十人论坛 | CF40研究 | 大投资闭源模型和小投资开源模型何以共存？——一个思考中美AI竞争机制的简明框架 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359415&idx=1&sn=a94ac4342810c51c0cb419d2602bd75f
+- 2026-12-05 | 晚点再听LaterCast | 大厂争抢通用Agent，真正赚钱的却是“最后一公里”丨Greg Isenberg | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489713&idx=1&sn=a7187bf826307ac6b33e161b4d7e014b
 - 2026-12-04 | 硅基观察Pro | 特斯拉FSD来中国了，售价6.4万！ | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494832&idx=1&sn=817735b157f5fa2f488fad3fcfb80397
 - 2026-12-05 | 中金点睛 | 一图读懂｜AI Agent发展路径 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872863&idx=1&sn=ad8b7523f17b06174e684f6147425341
 - 2026-12-05 | 中金点睛 | 会议预告 | 2026人形机器人投融资研讨会——共促具身智能产业良性发展 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247872989&idx=1&sn=cef0bd51e8d683264084f04d7911090a
