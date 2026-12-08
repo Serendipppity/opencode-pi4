@@ -1,5 +1,12 @@
 # 研究源文章索引（新→旧）
 
+- 2026-12-08 | 中金点睛 | 中金：联合解读中央政治局会议 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873266&idx=1&sn=f2c36b61ce0333c625899156921cbbcc
+- 2026-12-08 | 中金点睛 | 中金：收益率曲线倒挂之后 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873266&idx=2&sn=73a939f6bb915105f3009a80f0908e8d
+- 2026-12-08 | 中金点睛 | 中金：红利还能买什么？ | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873266&idx=3&sn=eac3fda232f7ba150a43629962affea3
+- 2026-12-07 | 远川研究所 | 达里奥有几个师？ | https://mp.weixin.qq.com/s?__biz=MzIwMDY2NTgwMA==&mid=2247528242&idx=1&sn=10ec974847c5ee1f5f0262af8d949aff
+- 2026-12-07 | 硅基观察Pro | 爱奇艺跌成0.43美元“仙股”，AI短剧钉死了长视频的棺材板 | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494839&idx=1&sn=35b456e080ff40c4b76e6ddd7f2fd290
+- 2026-12-07 | 中国金融四十人论坛 | 中共中央政治局会议：加力稳就业、稳企业、稳市场、稳预期 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359421&idx=1&sn=9f9eced77d7c2719a520a53f571ede1a
+- 2026-12-06 | 晚点再听LaterCast | 借助Claude Code，如何以0.83美元量产获客视频？丨Jason Lee | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489721&idx=1&sn=4ac67279977b65af406339178f041729
 - 2026-12-07 | 中金点睛 | 中金2027年度展望 | 经济循环：解轭疏壅 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873186&idx=1&sn=e85b77c6118fb4a526099c9429d0b400
 - 2026-12-07 | 中金点睛 | 中金2027年度展望 | 金融工程：向宽而生，待势而动 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873186&idx=2&sn=80570c3ef5cffeadd783febae3cfe6c8
 - 2026-12-07 | 中金点睛 | 中金：弱非农支持联储谨慎加息 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873186&idx=3&sn=e2176556e7a3d1774f28a75411a5d52a
