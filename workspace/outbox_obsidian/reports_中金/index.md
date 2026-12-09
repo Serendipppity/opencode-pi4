@@ -1,5 +1,13 @@
 # 研究源文章索引（新→旧）
 
+- 2026-12-09 | 硅谷科技评论 | CES 2027 前瞻：SVTR 国际代表团探访参展企业（持续更新） | https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513348&idx=1&sn=13ac053000be3b712f8fe40dedff1ddf
+- 2026-12-09 | 中金点睛 | 中金 | 中国酒店业：不一样的复苏，一样的成长 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873590&idx=1&sn=7dc65b37a3f805c20b1128f97eb929fe
+- 2026-12-09 | 中金点睛 | 中金：从规模扩张到结构优化 ——“十五五”时期“六张网”投资展望 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873590&idx=2&sn=9d9b6797bff5fc8f84c982b6ba62e857
+- 2026-12-09 | 中金点睛 | 中金2027年度展望 | 汇率：强美元或逐步退坡 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873590&idx=3&sn=7ba45cc6770665f2a814b3f593279cf9
+- 2026-12-08 | 硅基观察Pro | 中国模型全部跌出前10，中美的AI差距又拉大了？ | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494850&idx=1&sn=d3397d2c375055fd012c8eb7f67f3fb0
+- 2026-12-08 | 中国金融四十人论坛 | 田轩：耐心资本“形长实短”，制度端如何破解 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359433&idx=1&sn=34381553948acbfc0421d05ea724c960
+- 2026-12-08 | 晚点再听LaterCast | 3块钱在 LibTV 深度实测阿里 HappyWan: 新模型实现新水准 | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489790&idx=1&sn=f5b3191835641be4315bc0b36a4e74c3
+- 2026-12-07 | 晚点再听LaterCast | 硅谷正在疯抢“前线部署工程师”丨Lenny's Podcast | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489777&idx=1&sn=09dcd5f3b49f19a5eae94bc7c47e0fd5
 - 2026-12-08 | 中金点睛 | 中金：联合解读中央政治局会议 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873266&idx=1&sn=f2c36b61ce0333c625899156921cbbcc
 - 2026-12-08 | 中金点睛 | 中金：收益率曲线倒挂之后 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873266&idx=2&sn=73a939f6bb915105f3009a80f0908e8d
 - 2026-12-08 | 中金点睛 | 中金：红利还能买什么？ | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873266&idx=3&sn=eac3fda232f7ba150a43629962affea3
