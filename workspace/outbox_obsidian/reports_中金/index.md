@@ -1,5 +1,14 @@
 # 研究源文章索引（新→旧）
 
+- 2026-12-10 | 硅谷科技评论 | WIRobotics：卖出 4,000 台可穿戴机器人后，把下一代带到 CES | https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513353&idx=1&sn=f29a3e17469d5d82856582b8d0b84158
+- 2026-12-10 | 中金点睛 | 中金：以鹰派加息，换市场信心 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873732&idx=1&sn=d073cd60c54491f2c1cdea9d570f32a5
+- 2026-12-10 | 中金点睛 | 中金：美联储还不打算停手 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873732&idx=2&sn=2346a566a7fa4d6df97f683c6aaa83dd
+- 2026-12-10 | 中金点睛 | 中金：输入性涨价趋缓，内生通胀仍温和——2026年11月物价数据点评 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873732&idx=3&sn=0ecff73e33cff46cf80ccb9a0a850ccd
+- 2026-12-09 | 晚点再听LaterCast | 谷歌研究掌门人：当AI接管初级工作，职场只剩两种稀缺能力丨Silicon Valley Girl | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489820&idx=1&sn=08db60970c92a4a2460c3e0c94392cd1
+- 2026-12-09 | 远川研究所 | 天下没有免费的巴菲特 | https://mp.weixin.qq.com/s?__biz=MzIwMDY2NTgwMA==&mid=2247528246&idx=1&sn=0ce2957fb227d916b670ecf696ce244d
+- 2026-12-09 | 中国金融四十人论坛 | 高盛闪辉：预计2027年中国GDP增速为4.5%，人民币有望继续升值 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359456&idx=1&sn=9b9f01a82165f7a4322558eacd0217ee
+- 2026-12-09 | 中国金融四十人论坛 | 锐评 | 11月通胀回落的含义 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359456&idx=2&sn=07ab5c63bac18dead03d28bc43fc3634
+- 2026-12-09 | 硅基观察Pro | 从3130万亿Token真实消耗，看懂AI行业8个残酷真相 | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494864&idx=1&sn=820ce462cc37c4105a4ac6afee7e5697
 - 2026-12-09 | 硅谷科技评论 | CES 2027 前瞻：SVTR 国际代表团探访参展企业（持续更新） | https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513348&idx=1&sn=13ac053000be3b712f8fe40dedff1ddf
 - 2026-12-09 | 中金点睛 | 中金 | 中国酒店业：不一样的复苏，一样的成长 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873590&idx=1&sn=7dc65b37a3f805c20b1128f97eb929fe
 - 2026-12-09 | 中金点睛 | 中金：从规模扩张到结构优化 ——“十五五”时期“六张网”投资展望 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873590&idx=2&sn=9d9b6797bff5fc8f84c982b6ba62e857
