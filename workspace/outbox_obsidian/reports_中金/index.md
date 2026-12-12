@@ -1,5 +1,8 @@
 # 研究源文章索引（新→旧）
 
+- 2026-12-11 | 中金点睛 | 中金：联合解读中央经济工作会议 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873977&idx=1&sn=8bd587d9b1868260db4e2598aadd1db7
+- 2026-12-11 | 中金点睛 | 中金2027年度展望 | 海外酒店：韧性延续，强者恒强 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873977&idx=2&sn=6b5715d86e4fb0735719f41a4dd5993f
+- 2026-12-11 | 中金点睛 | 中金2027年度展望 | 煤炭：煤炭供需紧平衡，安全溢价再重估 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873977&idx=3&sn=927052d2b4afbd2b645879969553d656
 - 2026-12-10 | 晚点再听LaterCast | 三个人管九个AI部门，这家公司怎样运转？丨Greg Isenberg | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489833&idx=1&sn=2ec25f6d6ec9a9d8903f10feb2b497a8
 - 2026-12-10 | 硅基观察Pro | 一个月暴涨353%，靠卖收银机干出千亿市值！港股“物理AI最猛妖股”有多魔幻？ | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494869&idx=1&sn=935bf1208fc36afbe49423e46ee49b56
 - 2026-12-10 | 硅谷科技评论 | WIRobotics：卖出 4,000 台可穿戴机器人后，把下一代带到 CES | https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513353&idx=1&sn=f29a3e17469d5d82856582b8d0b84158
