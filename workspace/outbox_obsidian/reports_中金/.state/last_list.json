@@ -1,30 +1,42 @@
 {
-  "saved_at": "2026-12-12T20:32:39+08:00",
+  "saved_at": "2026-12-13T20:30:49+08:00",
   "count": 80,
   "articles": [
     {
-      "feed": "中金点睛",
-      "mode": "keyword",
-      "title": "中金：联合解读中央经济工作会议",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873977&idx=1&sn=8bd587d9b1868260db4e2598aadd1db7",
-      "date": "2026-12-11 08:14",
-      "chars": 18414,
-      "img_count": 8,
+      "feed": "硅谷科技评论",
+      "mode": "manual",
+      "title": "微软 CEO 纳德拉个人跟投 Runlayer：大厂做了智能体护栏，钱押在独立管控层",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513368&idx=1&sn=3ef1f66a948df2078af838d891696e6f",
+      "date": "2026-12-13 11:30",
+      "chars": 3730,
+      "img_count": 4,
       "hit": [],
-      "id": "2247873977_1",
+      "id": "2247513368_1",
       "no": 1
     },
     {
-      "feed": "中金点睛",
-      "mode": "keyword",
-      "title": "中金2027年度展望 | 海外酒店：韧性延续，强者恒强",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873977&idx=2&sn=6b5715d86e4fb0735719f41a4dd5993f",
-      "date": "2026-12-11 08:14",
-      "chars": 10462,
-      "img_count": 11,
+      "feed": "硅谷科技评论",
+      "mode": "manual",
+      "title": "Saronic 融 17.5 亿美元，却要建 32 亿美元船厂：美国硬件创业公司开始自己建厂",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513361&idx=1&sn=52ae8fac9f5077f124c96b3fa6c89143",
+      "date": "2026-12-12 11:30",
+      "chars": 6407,
+      "img_count": 7,
       "hit": [],
-      "id": "2247873977_2",
+      "id": "2247513361_1",
       "no": 2
+    },
+    {
+      "feed": "硅谷科技评论",
+      "mode": "manual",
+      "title": "StrideMatch：一段手机视频选跑鞋，每月 6.99 欧元起对上免费的对手｜CES 2027 前瞻",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513357&idx=1&sn=25bc1e45a7f8c0d0e7948c4c84019704",
+      "date": "2026-12-11 11:30",
+      "chars": 5160,
+      "img_count": 6,
+      "hit": [],
+      "id": "2247513357_1",
+      "no": 3
     },
     {
       "feed": "中金点睛",
@@ -36,7 +48,31 @@
       "img_count": 35,
       "hit": [],
       "id": "2247873977_3",
-      "no": 3
+      "no": 4
+    },
+    {
+      "feed": "中金点睛",
+      "mode": "keyword",
+      "title": "中金2027年度展望 | 海外酒店：韧性延续，强者恒强",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873977&idx=2&sn=6b5715d86e4fb0735719f41a4dd5993f",
+      "date": "2026-12-11 08:14",
+      "chars": 10462,
+      "img_count": 11,
+      "hit": [],
+      "id": "2247873977_2",
+      "no": 5
+    },
+    {
+      "feed": "中金点睛",
+      "mode": "keyword",
+      "title": "中金：联合解读中央经济工作会议",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873977&idx=1&sn=8bd587d9b1868260db4e2598aadd1db7",
+      "date": "2026-12-11 08:14",
+      "chars": 18414,
+      "img_count": 8,
+      "hit": [],
+      "id": "2247873977_1",
+      "no": 6
     },
     {
       "feed": "晚点再听LaterCast",
@@ -48,7 +84,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247489833_1",
-      "no": 4
+      "no": 7
     },
     {
       "feed": "硅基观察Pro",
@@ -60,7 +96,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247494869_1",
-      "no": 5
+      "no": 8
     },
     {
       "feed": "硅谷科技评论",
@@ -72,31 +108,7 @@
       "img_count": 6,
       "hit": [],
       "id": "2247513353_1",
-      "no": 6
-    },
-    {
-      "feed": "中金点睛",
-      "mode": "keyword",
-      "title": "中金：以鹰派加息，换市场信心",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873732&idx=1&sn=d073cd60c54491f2c1cdea9d570f32a5",
-      "date": "2026-12-10 08:12",
-      "chars": 5512,
-      "img_count": 8,
-      "hit": [],
-      "id": "2247873732_1",
-      "no": 7
-    },
-    {
-      "feed": "中金点睛",
-      "mode": "keyword",
-      "title": "中金：美联储还不打算停手",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873732&idx=2&sn=2346a566a7fa4d6df97f683c6aaa83dd",
-      "date": "2026-12-10 08:12",
-      "chars": 11097,
-      "img_count": 22,
-      "hit": [],
-      "id": "2247873732_2",
-      "no": 8
+      "no": 9
     },
     {
       "feed": "中金点睛",
@@ -108,7 +120,31 @@
       "img_count": 12,
       "hit": [],
       "id": "2247873732_3",
-      "no": 9
+      "no": 10
+    },
+    {
+      "feed": "中金点睛",
+      "mode": "keyword",
+      "title": "中金：美联储还不打算停手",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873732&idx=2&sn=2346a566a7fa4d6df97f683c6aaa83dd",
+      "date": "2026-12-10 08:12",
+      "chars": 11097,
+      "img_count": 22,
+      "hit": [],
+      "id": "2247873732_2",
+      "no": 11
+    },
+    {
+      "feed": "中金点睛",
+      "mode": "keyword",
+      "title": "中金：以鹰派加息，换市场信心",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873732&idx=1&sn=d073cd60c54491f2c1cdea9d570f32a5",
+      "date": "2026-12-10 08:12",
+      "chars": 5512,
+      "img_count": 8,
+      "hit": [],
+      "id": "2247873732_1",
+      "no": 12
     },
     {
       "feed": "晚点再听LaterCast",
@@ -120,7 +156,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247489820_1",
-      "no": 10
+      "no": 13
     },
     {
       "feed": "远川研究所",
@@ -132,19 +168,7 @@
       "img_count": 14,
       "hit": [],
       "id": "2247528246_1",
-      "no": 11
-    },
-    {
-      "feed": "中国金融四十人论坛",
-      "mode": "manual",
-      "title": "高盛闪辉：预计2027年中国GDP增速为4.5%，人民币有望继续升值",
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359456&idx=1&sn=9b9f01a82165f7a4322558eacd0217ee",
-      "date": "2026-12-09 20:30",
-      "chars": 7750,
-      "img_count": 16,
-      "hit": [],
-      "id": "2686359456_1",
-      "no": 12
+      "no": 14
     },
     {
       "feed": "中国金融四十人论坛",
@@ -156,7 +180,19 @@
       "img_count": 14,
       "hit": [],
       "id": "2686359456_2",
-      "no": 13
+      "no": 15
+    },
+    {
+      "feed": "中国金融四十人论坛",
+      "mode": "manual",
+      "title": "高盛闪辉：预计2027年中国GDP增速为4.5%，人民币有望继续升值",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359456&idx=1&sn=9b9f01a82165f7a4322558eacd0217ee",
+      "date": "2026-12-09 20:30",
+      "chars": 7750,
+      "img_count": 16,
+      "hit": [],
+      "id": "2686359456_1",
+      "no": 16
     },
     {
       "feed": "硅基观察Pro",
@@ -168,7 +204,7 @@
       "img_count": 11,
       "hit": [],
       "id": "2247494864_1",
-      "no": 14
+      "no": 17
     },
     {
       "feed": "硅谷科技评论",
@@ -180,31 +216,7 @@
       "img_count": 4,
       "hit": [],
       "id": "2247513348_1",
-      "no": 15
-    },
-    {
-      "feed": "中金点睛",
-      "mode": "keyword",
-      "title": "中金 | 中国酒店业：不一样的复苏，一样的成长",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873590&idx=1&sn=7dc65b37a3f805c20b1128f97eb929fe",
-      "date": "2026-12-09 07:25",
-      "chars": 29638,
-      "img_count": 36,
-      "hit": [],
-      "id": "2247873590_1",
-      "no": 16
-    },
-    {
-      "feed": "中金点睛",
-      "mode": "keyword",
-      "title": "中金：从规模扩张到结构优化 ——“十五五”时期“六张网”投资展望",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873590&idx=2&sn=9d9b6797bff5fc8f84c982b6ba62e857",
-      "date": "2026-12-09 07:25",
-      "chars": 22984,
-      "img_count": 27,
-      "hit": [],
-      "id": "2247873590_2",
-      "no": 17
+      "no": 18
     },
     {
       "feed": "中金点睛",
@@ -216,7 +228,31 @@
       "img_count": 20,
       "hit": [],
       "id": "2247873590_3",
-      "no": 18
+      "no": 19
+    },
+    {
+      "feed": "中金点睛",
+      "mode": "keyword",
+      "title": "中金：从规模扩张到结构优化 ——“十五五”时期“六张网”投资展望",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873590&idx=2&sn=9d9b6797bff5fc8f84c982b6ba62e857",
+      "date": "2026-12-09 07:25",
+      "chars": 22984,
+      "img_count": 27,
+      "hit": [],
+      "id": "2247873590_2",
+      "no": 20
+    },
+    {
+      "feed": "中金点睛",
+      "mode": "keyword",
+      "title": "中金 | 中国酒店业：不一样的复苏，一样的成长",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873590&idx=1&sn=7dc65b37a3f805c20b1128f97eb929fe",
+      "date": "2026-12-09 07:25",
+      "chars": 29638,
+      "img_count": 36,
+      "hit": [],
+      "id": "2247873590_1",
+      "no": 21
     },
     {
       "feed": "硅基观察Pro",
@@ -228,7 +264,7 @@
       "img_count": 5,
       "hit": [],
       "id": "2247494850_1",
-      "no": 19
+      "no": 22
     },
     {
       "feed": "中国金融四十人论坛",
@@ -240,7 +276,7 @@
       "img_count": 16,
       "hit": [],
       "id": "2686359433_1",
-      "no": 20
+      "no": 23
     },
     {
       "feed": "晚点再听LaterCast",
@@ -252,19 +288,19 @@
       "img_count": 10,
       "hit": [],
       "id": "2247489790_1",
-      "no": 21
+      "no": 24
     },
     {
       "feed": "中金点睛",
       "mode": "keyword",
-      "title": "中金：联合解读中央政治局会议",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873266&idx=1&sn=f2c36b61ce0333c625899156921cbbcc",
+      "title": "中金：红利还能买什么？",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873266&idx=3&sn=eac3fda232f7ba150a43629962affea3",
       "date": "2026-12-08 07:36",
-      "chars": 14902,
-      "img_count": 10,
+      "chars": 9535,
+      "img_count": 11,
       "hit": [],
-      "id": "2247873266_1",
-      "no": 22
+      "id": "2247873266_3",
+      "no": 25
     },
     {
       "feed": "晚点再听LaterCast",
@@ -276,7 +312,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247489777_1",
-      "no": 23
+      "no": 26
     },
     {
       "feed": "远川研究所",
@@ -288,7 +324,7 @@
       "img_count": 11,
       "hit": [],
       "id": "2247528242_1",
-      "no": 24
+      "no": 27
     },
     {
       "feed": "硅基观察Pro",
@@ -300,7 +336,7 @@
       "img_count": 4,
       "hit": [],
       "id": "2247494839_1",
-      "no": 25
+      "no": 28
     },
     {
       "feed": "中国金融四十人论坛",
@@ -312,7 +348,7 @@
       "img_count": 13,
       "hit": [],
       "id": "2686359421_1",
-      "no": 26
+      "no": 29
     },
     {
       "feed": "硅谷科技评论",
@@ -324,7 +360,7 @@
       "img_count": 4,
       "hit": [],
       "id": "2247513341_1",
-      "no": 27
+      "no": 30
     },
     {
       "feed": "晚点再听LaterCast",
@@ -336,7 +372,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247489721_1",
-      "no": 28
+      "no": 31
     },
     {
       "feed": "中国金融四十人论坛",
@@ -348,7 +384,7 @@
       "img_count": 20,
       "hit": [],
       "id": "2686359415_1",
-      "no": 29
+      "no": 32
     },
     {
       "feed": "晚点再听LaterCast",
@@ -360,7 +396,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247489713_1",
-      "no": 30
+      "no": 33
     },
     {
       "feed": "硅基观察Pro",
@@ -372,7 +408,7 @@
       "img_count": 1,
       "hit": [],
       "id": "2247494832_1",
-      "no": 31
+      "no": 34
     },
     {
       "feed": "晚点再听LaterCast",
@@ -384,19 +420,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247489704_1",
-      "no": 32
-    },
-    {
-      "feed": "中国金融四十人论坛",
-      "mode": "manual",
-      "title": "读懂金融改革的中国路径｜文末福利",
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359404&idx=1&sn=b2432127e59c06971856ca2ce255303e",
-      "date": "2026-12-04 20:02",
-      "chars": 8596,
-      "img_count": 17,
-      "hit": [],
-      "id": "2686359404_1",
-      "no": 33
+      "no": 35
     },
     {
       "feed": "中国金融四十人论坛",
@@ -408,7 +432,19 @@
       "img_count": 2,
       "hit": [],
       "id": "2686359404_2",
-      "no": 34
+      "no": 36
+    },
+    {
+      "feed": "中国金融四十人论坛",
+      "mode": "manual",
+      "title": "读懂金融改革的中国路径｜文末福利",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359404&idx=1&sn=b2432127e59c06971856ca2ce255303e",
+      "date": "2026-12-04 20:02",
+      "chars": 8596,
+      "img_count": 17,
+      "hit": [],
+      "id": "2686359404_1",
+      "no": 37
     },
     {
       "feed": "硅基观察Pro",
@@ -420,7 +456,7 @@
       "img_count": 7,
       "hit": [],
       "id": "2247494809_1",
-      "no": 35
+      "no": 38
     },
     {
       "feed": "远川研究所",
@@ -432,7 +468,7 @@
       "img_count": 12,
       "hit": [],
       "id": "2247528229_1",
-      "no": 36
+      "no": 39
     },
     {
       "feed": "晚点再听LaterCast",
@@ -444,7 +480,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247489699_1",
-      "no": 37
+      "no": 40
     },
     {
       "feed": "中国金融四十人论坛",
@@ -456,7 +492,7 @@
       "img_count": 16,
       "hit": [],
       "id": "2686359386_1",
-      "no": 38
+      "no": 41
     },
     {
       "feed": "硅基观察Pro",
@@ -468,7 +504,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247494797_1",
-      "no": 39
+      "no": 42
     },
     {
       "feed": "远川研究所",
@@ -480,7 +516,7 @@
       "img_count": 17,
       "hit": [],
       "id": "2247528217_1",
-      "no": 40
+      "no": 43
     },
     {
       "feed": "晚点再听LaterCast",
@@ -492,7 +528,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247489689_1",
-      "no": 41
+      "no": 44
     },
     {
       "feed": "硅基观察Pro",
@@ -504,7 +540,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247494792_1",
-      "no": 42
+      "no": 45
     },
     {
       "feed": "中国金融四十人论坛",
@@ -516,7 +552,7 @@
       "img_count": 17,
       "hit": [],
       "id": "2686359379_1",
-      "no": 43
+      "no": 46
     },
     {
       "feed": "晚点再听LaterCast",
@@ -528,7 +564,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247489682_1",
-      "no": 44
+      "no": 47
     },
     {
       "feed": "中国金融四十人论坛",
@@ -540,7 +576,7 @@
       "img_count": 16,
       "hit": [],
       "id": "2686359362_1",
-      "no": 45
+      "no": 48
     },
     {
       "feed": "硅基观察Pro",
@@ -552,7 +588,7 @@
       "img_count": 4,
       "hit": [],
       "id": "2247494786_1",
-      "no": 46
+      "no": 49
     },
     {
       "feed": "硅基观察Pro",
@@ -564,7 +600,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247494779_1",
-      "no": 47
+      "no": 50
     },
     {
       "feed": "硅谷科技评论",
@@ -576,7 +612,7 @@
       "img_count": 5,
       "hit": [],
       "id": "2247513334_1",
-      "no": 48
+      "no": 51
     },
     {
       "feed": "远川研究所",
@@ -588,7 +624,7 @@
       "img_count": 13,
       "hit": [],
       "id": "2247528215_1",
-      "no": 49
+      "no": 52
     },
     {
       "feed": "远川研究所",
@@ -600,7 +636,7 @@
       "img_count": 15,
       "hit": [],
       "id": "2247528214_1",
-      "no": 50
+      "no": 53
     },
     {
       "feed": "远川研究所",
@@ -612,7 +648,7 @@
       "img_count": 10,
       "hit": [],
       "id": "2247528183_1",
-      "no": 51
+      "no": 54
     },
     {
       "feed": "远川研究所",
@@ -624,7 +660,7 @@
       "img_count": 21,
       "hit": [],
       "id": "2247528161_1",
-      "no": 52
+      "no": 55
     },
     {
       "feed": "饭统戴老板",
@@ -636,7 +672,7 @@
       "img_count": 10,
       "hit": [],
       "id": "2247495058_1",
-      "no": 53
+      "no": 56
     },
     {
       "feed": "远川研究所",
@@ -648,7 +684,7 @@
       "img_count": 23,
       "hit": [],
       "id": "2247528126_1",
-      "no": 54
+      "no": 57
     },
     {
       "feed": "饭统戴老板",
@@ -660,7 +696,7 @@
       "img_count": 15,
       "hit": [],
       "id": "2247495057_1",
-      "no": 55
+      "no": 58
     },
     {
       "feed": "远川研究所",
@@ -672,7 +708,7 @@
       "img_count": 18,
       "hit": [],
       "id": "2247528101_1",
-      "no": 56
+      "no": 59
     },
     {
       "feed": "硅谷科技评论",
@@ -684,7 +720,7 @@
       "img_count": 4,
       "hit": [],
       "id": "2247513324_1",
-      "no": 57
+      "no": 60
     },
     {
       "feed": "饭统戴老板",
@@ -696,7 +732,7 @@
       "img_count": 11,
       "hit": [],
       "id": "2247495013_1",
-      "no": 58
+      "no": 61
     },
     {
       "feed": "硅谷科技评论",
@@ -708,7 +744,7 @@
       "img_count": 6,
       "hit": [],
       "id": "2247513318_1",
-      "no": 59
+      "no": 62
     },
     {
       "feed": "饭统戴老板",
@@ -720,7 +756,7 @@
       "img_count": 13,
       "hit": [],
       "id": "2247494987_1",
-      "no": 60
+      "no": 63
     },
     {
       "feed": "硅谷科技评论",
@@ -732,42 +768,6 @@
       "img_count": 5,
       "hit": [],
       "id": "2247513314_1",
-      "no": 61
-    },
-    {
-      "feed": "硅谷科技评论",
-      "mode": "manual",
-      "title": "Gradient：离开谷歌第一年，8 笔出手里 7 笔是追加投资",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513308&idx=1&sn=b4a0f4bf2159dd6795bcc884fe31f015",
-      "date": "2026-11-12 11:30",
-      "chars": 6961,
-      "img_count": 8,
-      "hit": [],
-      "id": "2247513308_1",
-      "no": 62
-    },
-    {
-      "feed": "硅谷科技评论",
-      "mode": "manual",
-      "title": "军用无人机公司 Shield AI 融 25 亿美元，股权只占四成：国防 AI 大轮开始由银行配钱",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513298&idx=1&sn=5fe3f98cf6df536a173b050b2f6e8c7a",
-      "date": "2026-11-08 11:30",
-      "chars": 5612,
-      "img_count": 3,
-      "hit": [],
-      "id": "2247513298_1",
-      "no": 63
-    },
-    {
-      "feed": "硅谷科技评论",
-      "mode": "manual",
-      "title": "从 CES 发现，到硅谷成交",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513292&idx=1&sn=ba7ff366889b4cc0ff64db5066a3caca",
-      "date": "2026-11-06 11:30",
-      "chars": 4999,
-      "img_count": 5,
-      "hit": [],
-      "id": "2247513292_1",
       "no": 64
     },
     {

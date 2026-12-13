@@ -1,5 +1,8 @@
 # 研究源文章索引（新→旧）
 
+- 2026-12-13 | 硅谷科技评论 | 微软 CEO 纳德拉个人跟投 Runlayer：大厂做了智能体护栏，钱押在独立管控层 | https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513368&idx=1&sn=3ef1f66a948df2078af838d891696e6f
+- 2026-12-12 | 硅谷科技评论 | Saronic 融 17.5 亿美元，却要建 32 亿美元船厂：美国硬件创业公司开始自己建厂 | https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513361&idx=1&sn=52ae8fac9f5077f124c96b3fa6c89143
+- 2026-12-11 | 硅谷科技评论 | StrideMatch：一段手机视频选跑鞋，每月 6.99 欧元起对上免费的对手｜CES 2027 前瞻 | https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513357&idx=1&sn=25bc1e45a7f8c0d0e7948c4c84019704
 - 2026-12-11 | 中金点睛 | 中金：联合解读中央经济工作会议 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873977&idx=1&sn=8bd587d9b1868260db4e2598aadd1db7
 - 2026-12-11 | 中金点睛 | 中金2027年度展望 | 海外酒店：韧性延续，强者恒强 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873977&idx=2&sn=6b5715d86e4fb0735719f41a4dd5993f
 - 2026-12-11 | 中金点睛 | 中金2027年度展望 | 煤炭：煤炭供需紧平衡，安全溢价再重估 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873977&idx=3&sn=927052d2b4afbd2b645879969553d656
