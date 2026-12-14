@@ -1,5 +1,17 @@
 # 研究源文章索引（新→旧）
 
+- 2026-12-13 | 晚点再听LaterCast | GPT-6.3 Astra 简直令人难以置信丨Greg Isenberg | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489852&idx=1&sn=72fa30ac6742c05cf1fe0728991fa3aa
+- 2026-12-13 | 饭统戴老板 | 远川研究所2027招聘计划 | https://mp.weixin.qq.com/s?__biz=MzU4NDY2MDMzMA==&mid=2247495091&idx=2&sn=ff02156048ff5831810596fdbaf5f1ed
+- 2026-12-13 | 饭统戴老板 | 汤唯的奇幻漂流 | https://mp.weixin.qq.com/s?__biz=MzU4NDY2MDMzMA==&mid=2247495091&idx=1&sn=a87a644ae191c4d12a4fc55caf556737
+- 2026-12-13 | 远川研究所 | 智界20万辆，增长与进化 | https://mp.weixin.qq.com/s?__biz=MzIwMDY2NTgwMA==&mid=2247528285&idx=1&sn=9d380dc10c20a7217715dfd519c01a18
+- 2026-12-13 | 中国金融四十人论坛 | CF40研究 | 美国AI行业需要多少收入才能支撑资本市场预期的投资规模？ | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359500&idx=1&sn=b758be184ebb81e86a4a3370cbef0359
+- 2026-12-12 | 晚点再听LaterCast | 大厂竞逐算力时，AI应用的生意才刚开始丨a16z | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489847&idx=1&sn=005d9953a9e908b3b98d190fa1fe469b
+- 2026-12-11 | 晚点再听LaterCast | Lauren Tan：AI 时代工程师该换一种工作方式丨Nate Herk | AI Automation | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489840&idx=1&sn=46787f0e27b9bceeb8881a24e6e5ee1a
+- 2026-12-11 | 中国金融四十人论坛 | 人工智能发展的宏观经济效应及其治理响应 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359484&idx=2&sn=c40ec742db98a0b4ef8471fbd139aaf7
+- 2026-12-11 | 中国金融四十人论坛 | 刘春航：金融业如何跨越生成式AI的可靠性鸿沟？ | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359484&idx=1&sn=2818d17b169e8ea33386f2e1cda33502
+- 2026-12-11 | 硅基观察Pro | GPU只租不卖！英伟达要换一个“活法”了 | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494874&idx=1&sn=1189002ccf4db035ca597d9a5fcbf565
+- 2026-12-10 | 中国金融四十人论坛 | 锐评 | 美联储可能无须如此鹰派 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359462&idx=2&sn=abd75b82f23165cd4f702c56f89d0f32
+- 2026-12-10 | 中国金融四十人论坛 | 锐评 | 对2026年中央经济工作会议通稿的五点观察 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359462&idx=1&sn=6c4db060c8891d2499705347799e18fc
 - 2026-12-13 | 硅谷科技评论 | 微软 CEO 纳德拉个人跟投 Runlayer：大厂做了智能体护栏，钱押在独立管控层 | https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513368&idx=1&sn=3ef1f66a948df2078af838d891696e6f
 - 2026-12-12 | 硅谷科技评论 | Saronic 融 17.5 亿美元，却要建 32 亿美元船厂：美国硬件创业公司开始自己建厂 | https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513361&idx=1&sn=52ae8fac9f5077f124c96b3fa6c89143
 - 2026-12-11 | 硅谷科技评论 | StrideMatch：一段手机视频选跑鞋，每月 6.99 欧元起对上免费的对手｜CES 2027 前瞻 | https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513357&idx=1&sn=25bc1e45a7f8c0d0e7948c4c84019704
