@@ -1,5 +1,13 @@
 # 研究源文章索引（新→旧）
 
+- 2026-12-14 | 中国金融四十人论坛 | 锐评 | 私人部门融资缩量，社融同比少增 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359519&idx=2&sn=6cde831a534bef72f80eb11f69170426
+- 2026-12-14 | 中国金融四十人论坛 | 中央财办有关负责同志详解中央经济工作会议精神 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359519&idx=1&sn=a6990c5313e44e493d63693e9720bd05
+- 2026-12-14 | 硅基观察Pro | 靠AI倒腾地皮，利润暴涨225%！这家公司干成了日本增长最快地产商 | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494880&idx=1&sn=9fa647fec0a6ec9ba4f7362d8a3ec805
+- 2026-12-14 | 中金点睛 | 中金：非电子今年补库有限，但累计库存偏高 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247874292&idx=4&sn=ec1db0248c8e5ab1a7b8fac0a0baf6ac
+- 2026-12-14 | 中金点睛 | 中金 | AI应用参考（7）：办公Agent竞争转向企业上下文，价值或先在云上兑现 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247874292&idx=3&sn=a18526bd2f7d8d9bdf749016d0407367
+- 2026-12-14 | 中金点睛 | 中金2027年度展望 | 电力设备：内需有底筑根基，出海有势启新篇 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247874292&idx=2&sn=ea0b1687e55924f7b406318c1fd65d29
+- 2026-12-14 | 中金点睛 | 中金2027年度展望 | 中国宏观：向效率要内需 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247874292&idx=1&sn=150a735fbcfe3309bb73a93834354e20
+- 2026-12-13 | 中金点睛 | 互联网研究新搭档：中金互联网首席白洋Skill「洋葱」正式上线 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247874050&idx=1&sn=b60bae194be3e2977c5003b087a3e288
 - 2026-12-13 | 晚点再听LaterCast | GPT-6.3 Astra 简直令人难以置信丨Greg Isenberg | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489852&idx=1&sn=72fa30ac6742c05cf1fe0728991fa3aa
 - 2026-12-13 | 饭统戴老板 | 远川研究所2027招聘计划 | https://mp.weixin.qq.com/s?__biz=MzU4NDY2MDMzMA==&mid=2247495091&idx=2&sn=ff02156048ff5831810596fdbaf5f1ed
 - 2026-12-13 | 饭统戴老板 | 汤唯的奇幻漂流 | https://mp.weixin.qq.com/s?__biz=MzU4NDY2MDMzMA==&mid=2247495091&idx=1&sn=a87a644ae191c4d12a4fc55caf556737

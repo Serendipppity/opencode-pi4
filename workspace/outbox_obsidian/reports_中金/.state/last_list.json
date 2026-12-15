@@ -1,7 +1,91 @@
 {
-  "saved_at": "2026-12-14T20:30:23+08:00",
+  "saved_at": "2026-12-15T20:30:32+08:00",
   "count": 80,
   "articles": [
+    {
+      "feed": "中国金融四十人论坛",
+      "mode": "manual",
+      "title": "锐评 | 私人部门融资缩量，社融同比少增",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359519&idx=2&sn=6cde831a534bef72f80eb11f69170426",
+      "date": "2026-12-14 20:58",
+      "chars": 4378,
+      "img_count": 13,
+      "hit": [],
+      "id": "2686359519_2",
+      "no": 1
+    },
+    {
+      "feed": "中国金融四十人论坛",
+      "mode": "manual",
+      "title": "中央财办有关负责同志详解中央经济工作会议精神",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359519&idx=1&sn=a6990c5313e44e493d63693e9720bd05",
+      "date": "2026-12-14 20:58",
+      "chars": 10290,
+      "img_count": 4,
+      "hit": [],
+      "id": "2686359519_1",
+      "no": 2
+    },
+    {
+      "feed": "硅基观察Pro",
+      "mode": "manual",
+      "title": "靠AI倒腾地皮，利润暴涨225%！这家公司干成了日本增长最快地产商",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494880&idx=1&sn=9fa647fec0a6ec9ba4f7362d8a3ec805",
+      "date": "2026-12-14 19:00",
+      "chars": 4816,
+      "img_count": 4,
+      "hit": [],
+      "id": "2247494880_1",
+      "no": 3
+    },
+    {
+      "feed": "中金点睛",
+      "mode": "keyword",
+      "title": "中金：非电子今年补库有限，但累计库存偏高",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247874292&idx=4&sn=ec1db0248c8e5ab1a7b8fac0a0baf6ac",
+      "date": "2026-12-14 07:28",
+      "chars": 9203,
+      "img_count": 12,
+      "hit": [],
+      "id": "2247874292_4",
+      "no": 4
+    },
+    {
+      "feed": "中金点睛",
+      "mode": "keyword",
+      "title": "中金 | AI应用参考（7）：办公Agent竞争转向企业上下文，价值或先在云上兑现",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247874292&idx=3&sn=a18526bd2f7d8d9bdf749016d0407367",
+      "date": "2026-12-14 07:28",
+      "chars": 16110,
+      "img_count": 20,
+      "hit": [],
+      "id": "2247874292_3",
+      "no": 5
+    },
+    {
+      "feed": "中金点睛",
+      "mode": "keyword",
+      "title": "中金2027年度展望 | 电力设备：内需有底筑根基，出海有势启新篇",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247874292&idx=2&sn=ea0b1687e55924f7b406318c1fd65d29",
+      "date": "2026-12-14 07:28",
+      "chars": 15827,
+      "img_count": 20,
+      "hit": [],
+      "id": "2247874292_2",
+      "no": 6
+    },
+    {
+      "feed": "中金点睛",
+      "mode": "keyword",
+      "title": "中金2027年度展望 | 中国宏观：向效率要内需",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247874292&idx=1&sn=150a735fbcfe3309bb73a93834354e20",
+      "date": "2026-12-14 07:28",
+      "chars": 11591,
+      "img_count": 20,
+      "hit": [],
+      "id": "2247874292_1",
+      "no": 7
+    },
     {
       "feed": "晚点再听LaterCast",
       "mode": "manual",
@@ -12,7 +96,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247489852_1",
-      "no": 1
+      "no": 8
     },
     {
       "feed": "饭统戴老板",
@@ -24,7 +108,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247495091_2",
-      "no": 2
+      "no": 9
     },
     {
       "feed": "饭统戴老板",
@@ -36,7 +120,7 @@
       "img_count": 18,
       "hit": [],
       "id": "2247495091_1",
-      "no": 3
+      "no": 10
     },
     {
       "feed": "远川研究所",
@@ -48,7 +132,7 @@
       "img_count": 14,
       "hit": [],
       "id": "2247528285_1",
-      "no": 4
+      "no": 11
     },
     {
       "feed": "中国金融四十人论坛",
@@ -60,7 +144,7 @@
       "img_count": 21,
       "hit": [],
       "id": "2686359500_1",
-      "no": 5
+      "no": 12
     },
     {
       "feed": "硅谷科技评论",
@@ -72,7 +156,19 @@
       "img_count": 4,
       "hit": [],
       "id": "2247513368_1",
-      "no": 6
+      "no": 13
+    },
+    {
+      "feed": "中金点睛",
+      "mode": "keyword",
+      "title": "互联网研究新搭档：中金互联网首席白洋Skill「洋葱」正式上线",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247874050&idx=1&sn=b60bae194be3e2977c5003b087a3e288",
+      "date": "2026-12-13 10:00",
+      "chars": 2409,
+      "img_count": 4,
+      "hit": [],
+      "id": "2247874050_1",
+      "no": 14
     },
     {
       "feed": "晚点再听LaterCast",
@@ -84,7 +180,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247489847_1",
-      "no": 7
+      "no": 15
     },
     {
       "feed": "硅谷科技评论",
@@ -96,7 +192,7 @@
       "img_count": 7,
       "hit": [],
       "id": "2247513361_1",
-      "no": 8
+      "no": 16
     },
     {
       "feed": "晚点再听LaterCast",
@@ -108,7 +204,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247489840_1",
-      "no": 9
+      "no": 17
     },
     {
       "feed": "中国金融四十人论坛",
@@ -120,7 +216,7 @@
       "img_count": 16,
       "hit": [],
       "id": "2686359484_2",
-      "no": 10
+      "no": 18
     },
     {
       "feed": "中国金融四十人论坛",
@@ -132,7 +228,7 @@
       "img_count": 19,
       "hit": [],
       "id": "2686359484_1",
-      "no": 11
+      "no": 19
     },
     {
       "feed": "硅基观察Pro",
@@ -144,7 +240,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247494874_1",
-      "no": 12
+      "no": 20
     },
     {
       "feed": "硅谷科技评论",
@@ -156,7 +252,7 @@
       "img_count": 6,
       "hit": [],
       "id": "2247513357_1",
-      "no": 13
+      "no": 21
     },
     {
       "feed": "中金点睛",
@@ -168,7 +264,7 @@
       "img_count": 35,
       "hit": [],
       "id": "2247873977_3",
-      "no": 14
+      "no": 22
     },
     {
       "feed": "中金点睛",
@@ -180,7 +276,7 @@
       "img_count": 11,
       "hit": [],
       "id": "2247873977_2",
-      "no": 15
+      "no": 23
     },
     {
       "feed": "中金点睛",
@@ -192,7 +288,7 @@
       "img_count": 8,
       "hit": [],
       "id": "2247873977_1",
-      "no": 16
+      "no": 24
     },
     {
       "feed": "中国金融四十人论坛",
@@ -204,7 +300,7 @@
       "img_count": 13,
       "hit": [],
       "id": "2686359462_2",
-      "no": 17
+      "no": 25
     },
     {
       "feed": "中国金融四十人论坛",
@@ -216,7 +312,7 @@
       "img_count": 13,
       "hit": [],
       "id": "2686359462_1",
-      "no": 18
+      "no": 26
     },
     {
       "feed": "晚点再听LaterCast",
@@ -228,7 +324,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247489833_1",
-      "no": 19
+      "no": 27
     },
     {
       "feed": "硅基观察Pro",
@@ -240,7 +336,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247494869_1",
-      "no": 20
+      "no": 28
     },
     {
       "feed": "硅谷科技评论",
@@ -252,7 +348,7 @@
       "img_count": 6,
       "hit": [],
       "id": "2247513353_1",
-      "no": 21
+      "no": 29
     },
     {
       "feed": "中金点睛",
@@ -264,7 +360,7 @@
       "img_count": 12,
       "hit": [],
       "id": "2247873732_3",
-      "no": 22
+      "no": 30
     },
     {
       "feed": "中金点睛",
@@ -276,19 +372,7 @@
       "img_count": 22,
       "hit": [],
       "id": "2247873732_2",
-      "no": 23
-    },
-    {
-      "feed": "中金点睛",
-      "mode": "keyword",
-      "title": "中金：以鹰派加息，换市场信心",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873732&idx=1&sn=d073cd60c54491f2c1cdea9d570f32a5",
-      "date": "2026-12-10 08:12",
-      "chars": 5512,
-      "img_count": 8,
-      "hit": [],
-      "id": "2247873732_1",
-      "no": 24
+      "no": 31
     },
     {
       "feed": "晚点再听LaterCast",
@@ -300,7 +384,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247489820_1",
-      "no": 25
+      "no": 32
     },
     {
       "feed": "远川研究所",
@@ -312,7 +396,7 @@
       "img_count": 14,
       "hit": [],
       "id": "2247528246_1",
-      "no": 26
+      "no": 33
     },
     {
       "feed": "中国金融四十人论坛",
@@ -324,7 +408,7 @@
       "img_count": 14,
       "hit": [],
       "id": "2686359456_2",
-      "no": 27
+      "no": 34
     },
     {
       "feed": "中国金融四十人论坛",
@@ -336,7 +420,7 @@
       "img_count": 16,
       "hit": [],
       "id": "2686359456_1",
-      "no": 28
+      "no": 35
     },
     {
       "feed": "硅基观察Pro",
@@ -348,7 +432,7 @@
       "img_count": 11,
       "hit": [],
       "id": "2247494864_1",
-      "no": 29
+      "no": 36
     },
     {
       "feed": "硅谷科技评论",
@@ -360,43 +444,7 @@
       "img_count": 4,
       "hit": [],
       "id": "2247513348_1",
-      "no": 30
-    },
-    {
-      "feed": "中金点睛",
-      "mode": "keyword",
-      "title": "中金2027年度展望 | 汇率：强美元或逐步退坡",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873590&idx=3&sn=7ba45cc6770665f2a814b3f593279cf9",
-      "date": "2026-12-09 07:25",
-      "chars": 27760,
-      "img_count": 20,
-      "hit": [],
-      "id": "2247873590_3",
-      "no": 31
-    },
-    {
-      "feed": "中金点睛",
-      "mode": "keyword",
-      "title": "中金：从规模扩张到结构优化 ——“十五五”时期“六张网”投资展望",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873590&idx=2&sn=9d9b6797bff5fc8f84c982b6ba62e857",
-      "date": "2026-12-09 07:25",
-      "chars": 22984,
-      "img_count": 27,
-      "hit": [],
-      "id": "2247873590_2",
-      "no": 32
-    },
-    {
-      "feed": "中金点睛",
-      "mode": "keyword",
-      "title": "中金 | 中国酒店业：不一样的复苏，一样的成长",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873590&idx=1&sn=7dc65b37a3f805c20b1128f97eb929fe",
-      "date": "2026-12-09 07:25",
-      "chars": 29638,
-      "img_count": 36,
-      "hit": [],
-      "id": "2247873590_1",
-      "no": 33
+      "no": 37
     },
     {
       "feed": "硅基观察Pro",
@@ -408,7 +456,7 @@
       "img_count": 5,
       "hit": [],
       "id": "2247494850_1",
-      "no": 34
+      "no": 38
     },
     {
       "feed": "中国金融四十人论坛",
@@ -420,7 +468,7 @@
       "img_count": 16,
       "hit": [],
       "id": "2686359433_1",
-      "no": 35
+      "no": 39
     },
     {
       "feed": "晚点再听LaterCast",
@@ -432,19 +480,7 @@
       "img_count": 10,
       "hit": [],
       "id": "2247489790_1",
-      "no": 36
-    },
-    {
-      "feed": "中金点睛",
-      "mode": "keyword",
-      "title": "中金：红利还能买什么？",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247873266&idx=3&sn=eac3fda232f7ba150a43629962affea3",
-      "date": "2026-12-08 07:36",
-      "chars": 9535,
-      "img_count": 11,
-      "hit": [],
-      "id": "2247873266_3",
-      "no": 37
+      "no": 40
     },
     {
       "feed": "晚点再听LaterCast",
@@ -456,7 +492,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247489777_1",
-      "no": 38
+      "no": 41
     },
     {
       "feed": "远川研究所",
@@ -468,7 +504,7 @@
       "img_count": 11,
       "hit": [],
       "id": "2247528242_1",
-      "no": 39
+      "no": 42
     },
     {
       "feed": "硅基观察Pro",
@@ -480,19 +516,7 @@
       "img_count": 4,
       "hit": [],
       "id": "2247494839_1",
-      "no": 40
-    },
-    {
-      "feed": "中国金融四十人论坛",
-      "mode": "manual",
-      "title": "中共中央政治局会议：加力稳就业、稳企业、稳市场、稳预期",
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359421&idx=1&sn=9f9eced77d7c2719a520a53f571ede1a",
-      "date": "2026-12-07 15:03",
-      "chars": 5319,
-      "img_count": 13,
-      "hit": [],
-      "id": "2686359421_1",
-      "no": 41
+      "no": 43
     },
     {
       "feed": "硅谷科技评论",
@@ -504,7 +528,7 @@
       "img_count": 4,
       "hit": [],
       "id": "2247513341_1",
-      "no": 42
+      "no": 44
     },
     {
       "feed": "晚点再听LaterCast",
@@ -516,19 +540,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247489721_1",
-      "no": 43
-    },
-    {
-      "feed": "中国金融四十人论坛",
-      "mode": "manual",
-      "title": "CF40研究 | 大投资闭源模型和小投资开源模型何以共存？——一个思考中美AI竞争机制的简明框架",
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359415&idx=1&sn=a94ac4342810c51c0cb419d2602bd75f",
-      "date": "2026-12-06 19:59",
-      "chars": 11394,
-      "img_count": 20,
-      "hit": [],
-      "id": "2686359415_1",
-      "no": 44
+      "no": 45
     },
     {
       "feed": "晚点再听LaterCast",
@@ -540,7 +552,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247489713_1",
-      "no": 45
+      "no": 46
     },
     {
       "feed": "硅基观察Pro",
@@ -552,7 +564,7 @@
       "img_count": 1,
       "hit": [],
       "id": "2247494832_1",
-      "no": 46
+      "no": 47
     },
     {
       "feed": "晚点再听LaterCast",
@@ -564,7 +576,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247489704_1",
-      "no": 47
+      "no": 48
     },
     {
       "feed": "硅基观察Pro",
@@ -576,7 +588,7 @@
       "img_count": 7,
       "hit": [],
       "id": "2247494809_1",
-      "no": 48
+      "no": 49
     },
     {
       "feed": "远川研究所",
@@ -588,7 +600,7 @@
       "img_count": 12,
       "hit": [],
       "id": "2247528229_1",
-      "no": 49
+      "no": 50
     },
     {
       "feed": "硅基观察Pro",
@@ -600,7 +612,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247494797_1",
-      "no": 50
+      "no": 51
     },
     {
       "feed": "远川研究所",
@@ -612,7 +624,7 @@
       "img_count": 17,
       "hit": [],
       "id": "2247528217_1",
-      "no": 51
+      "no": 52
     },
     {
       "feed": "硅基观察Pro",
@@ -624,18 +636,6 @@
       "img_count": 3,
       "hit": [],
       "id": "2247494792_1",
-      "no": 52
-    },
-    {
-      "feed": "硅基观察Pro",
-      "mode": "manual",
-      "title": "现在，轮到“卖保险”的收割AI红利了",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494786&idx=1&sn=2ce1e768888277c2ebaf9032e5f776ba",
-      "date": "2026-12-01 19:00",
-      "chars": 4721,
-      "img_count": 4,
-      "hit": [],
-      "id": "2247494786_1",
       "no": 53
     },
     {
