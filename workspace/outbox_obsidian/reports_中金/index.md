@@ -1,5 +1,13 @@
 # 研究源文章索引（新→旧）
 
+- 2026-12-15 | 晚点再听LaterCast | Orgo联合创始人：一个人就能开的AI Agent公司，目标月入10万美元丨Greg Isenberg | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489880&idx=1&sn=8317c774efd0279feba37b6cc10b1f69
+- 2026-12-15 | 远川研究所 | 竞 男 的 诱 惑 | https://mp.weixin.qq.com/s?__biz=MzIwMDY2NTgwMA==&mid=2247528385&idx=1&sn=0215f1d170347f055f4733cf63f37c6f
+- 2026-12-15 | 中金点睛 | 中金：融资新政有望改善房企投资、筹资活动 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247874760&idx=4&sn=91c3d67315741c7aa839d8fa46a949aa
+- 2026-12-15 | 中金点睛 | 中金：11月金融数据解读 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247874760&idx=3&sn=cada7982f7a777e6a141188b8f6d8393
+- 2026-12-15 | 中金点睛 | 中金2027年度展望 | 轻工制造：出海迎修复，消费寻成长 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247874760&idx=2&sn=e6eedffdda9b3ee27273b0b7390be64b
+- 2026-12-15 | 中金点睛 | 中金2027年度展望 | A股市场：激流稳渡 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247874760&idx=1&sn=ea4b898b1e18b332958f45970437bd2c
+- 2026-12-14 | 晚点再听LaterCast | 有Claude之后，还要不要用户故事地图？丨Lenny's Podcast | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489873&idx=1&sn=36fe11ccf66a6548513761da0a6fcda5
+- 2026-12-14 | 远川研究所 | 黄仁勋VS美国 | https://mp.weixin.qq.com/s?__biz=MzIwMDY2NTgwMA==&mid=2247528326&idx=1&sn=91e6edcdac32e55c3dc7f3c25cbe5504
 - 2026-12-14 | 中国金融四十人论坛 | 锐评 | 私人部门融资缩量，社融同比少增 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359519&idx=2&sn=6cde831a534bef72f80eb11f69170426
 - 2026-12-14 | 中国金融四十人论坛 | 中央财办有关负责同志详解中央经济工作会议精神 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359519&idx=1&sn=a6990c5313e44e493d63693e9720bd05
 - 2026-12-14 | 硅基观察Pro | 靠AI倒腾地皮，利润暴涨225%！这家公司干成了日本增长最快地产商 | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494880&idx=1&sn=9fa647fec0a6ec9ba4f7362d8a3ec805
