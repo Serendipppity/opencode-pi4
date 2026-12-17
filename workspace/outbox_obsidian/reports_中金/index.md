@@ -1,5 +1,9 @@
 # 研究源文章索引（新→旧）
 
+- 2026-12-16 | 中国金融四十人论坛 | 全球数据泄露事件频发，数智时代如何维护金融安全 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359534&idx=1&sn=093326a46016e9f8df50cf94a777f9e9
+- 2026-12-15 | 中国金融四十人论坛 | 宏观医生 | 11月经济复盘：外需不确定性上升，扩大内需重要性凸显 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359529&idx=1&sn=7882eaf207c34d9d66c6e5cff25fb681
+- 2026-12-16 | 硅基观察Pro | 90后集体掌权AI，大厂的老人们也该挪挪位子了 | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494890&idx=1&sn=7ae48a4fd30938aaf24837b16c1f61dc
+- 2026-12-15 | 硅基观察Pro | AI支付火了，稳定币龙头Circle只喝到了汤？ | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494885&idx=1&sn=a9d6caa37a1fe174ac946c5ff0c3850d
 - 2026-12-15 | 晚点再听LaterCast | Orgo联合创始人：一个人就能开的AI Agent公司，目标月入10万美元丨Greg Isenberg | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489880&idx=1&sn=8317c774efd0279feba37b6cc10b1f69
 - 2026-12-15 | 远川研究所 | 竞 男 的 诱 惑 | https://mp.weixin.qq.com/s?__biz=MzIwMDY2NTgwMA==&mid=2247528385&idx=1&sn=0215f1d170347f055f4733cf63f37c6f
 - 2026-12-15 | 中金点睛 | 中金：融资新政有望改善房企投资、筹资活动 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247874760&idx=4&sn=91c3d67315741c7aa839d8fa46a949aa
