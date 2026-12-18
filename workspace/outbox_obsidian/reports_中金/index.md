@@ -1,5 +1,22 @@
 # 研究源文章索引（新→旧）
 
+- 2026-12-18 | 中国金融四十人论坛 | 新经济逐渐挑起增长大梁，内需何时跟上？ | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359563&idx=1&sn=a1d0459f2d76b751dd4540ab0c5223be
+- 2026-12-17 | 硅基观察Pro | Skydive 刚刷屏，Gemini Live Duplex 1 又来了！蚂蚁和西湖心辰上个月就开源了全双工世界模型 | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494920&idx=2&sn=cab70861b1f8030ce0f3550d40f5e3a3
+- 2026-12-17 | 硅基观察Pro | 4个月股价翻倍！Roblox成游戏界的“红果”了？ | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494920&idx=1&sn=2c4ea10427d4420a9a5053a46c413992
+- 2026-12-17 | 中国金融四十人论坛 | CF40招聘 | 研究、市场等岗位开放中 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359550&idx=2&sn=2cae8cb921caa6554089935a6f31a234
+- 2026-12-17 | 中国金融四十人论坛 | 蔡昉：建立普惠性民生制度，共享人工智能发展红利 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359550&idx=1&sn=3933c56eaf5ff05eb05d1b2cc29b2254
+- 2026-12-17 | 晚点再听LaterCast | GrokBot让一个人的小生意开始自动运转丨Greg Isenberg | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489898&idx=1&sn=f780f3f6536d78d93c30f2ca90c291b4
+- 2026-12-17 | 中金点睛 | 中金 | 智能驾驶系列十四：FSD迈向V15，国内高阶智驾向主流车型下沉 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875219&idx=4&sn=f4bd1e6acebcc6b223e1343cf4407fc9
+- 2026-12-17 | 中金点睛 | 中金 | AI应用参考（8）：AI短剧——国内增长或面临岔路口，海外依然蓝海 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875219&idx=3&sn=035c42e576279338d5290434fdfec160
+- 2026-12-17 | 中金点睛 | 中金 • 全球金融科技 | 全球互联网券商投资手册：在周期中成长 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875219&idx=2&sn=80d8b5fa1fc3c8ea343ccc782a5a2a8c
+- 2026-12-17 | 中金点睛 | CGI深度 | 劳动成本上升未必抑制创新——基于扩张性再分配视角的分析 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875219&idx=1&sn=d858184d442627afe5777b3795f72463
+- 2026-12-16 | 晚点再听LaterCast | 雅虎前CEO谈如何找到自己的AI创业方向丨Silicon Valley Girl | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489889&idx=1&sn=4a4bb05140f616524050ab03526a9874
+- 2026-12-16 | 远川研究所 | 谁在批量制造漂亮饭？ | https://mp.weixin.qq.com/s?__biz=MzIwMDY2NTgwMA==&mid=2247528387&idx=1&sn=0e6f06469f5d444b7069c36b93d3636d
+- 2026-12-16 | 硅谷科技评论 | SVTR AI100 2027 启动全球提名：寻找 100 家高潜力 AI 创业公司 | https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513375&idx=1&sn=7f596ef167ca82ebd67d4123a575de86
+- 2026-12-16 | 中金点睛 | 中金2027年度展望 | 零售美妆：聚焦情绪消费主线，静待景气修复 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875076&idx=4&sn=5a1c9cd5293119b6a8c91f70c62f03b7
+- 2026-12-16 | 中金点睛 | 中金2027年度展望 | 保险：水落石出 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875076&idx=3&sn=ade768ec047a295395761376145b42fe
+- 2026-12-16 | 中金点睛 | 中金12月数说资产 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875076&idx=2&sn=07df0ad63552778257d6591eeddae596
+- 2026-12-16 | 中金点睛 | 中金2027年度展望 | 资产配置：蓄势待时 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875076&idx=1&sn=4b0c877ed9064ea713df207f391ef4ca
 - 2026-12-16 | 中国金融四十人论坛 | 全球数据泄露事件频发，数智时代如何维护金融安全 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359534&idx=1&sn=093326a46016e9f8df50cf94a777f9e9
 - 2026-12-15 | 中国金融四十人论坛 | 宏观医生 | 11月经济复盘：外需不确定性上升，扩大内需重要性凸显 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359529&idx=1&sn=7882eaf207c34d9d66c6e5cff25fb681
 - 2026-12-16 | 硅基观察Pro | 90后集体掌权AI，大厂的老人们也该挪挪位子了 | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494890&idx=1&sn=7ae48a4fd30938aaf24837b16c1f61dc
