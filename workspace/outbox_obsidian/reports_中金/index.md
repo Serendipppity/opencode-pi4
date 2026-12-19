@@ -1,5 +1,12 @@
 # 研究源文章索引（新→旧）
 
+- 2026-12-19 | 中金点睛 | 一图读懂｜2027年油价 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875449&idx=1&sn=9fc1b0227b96aa822c841e8ec40914ab
+- 2026-12-18 | 晚点再听LaterCast | Lauren Tan谈AI自动化开发，以及工程师的工作该怎么变丨Matt Palmer | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489905&idx=1&sn=e4f0e3aaec77a65a2cb94433282619e8
+- 2026-12-18 | 远川研究所 | 从牧场到片场，火山引擎的下半场 | https://mp.weixin.qq.com/s?__biz=MzIwMDY2NTgwMA==&mid=2247528402&idx=1&sn=b335b54cd2977cc828b4f49a60bc331f
+- 2026-12-18 | 中金点睛 | 中金：美元走势韧性的背后 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875500&idx=4&sn=dce7c7024af9bfa596385a6bbe21a266
+- 2026-12-18 | 中金点睛 | 中金 | 3D打印：消费级需求高景气，耗材涨价有望持续 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875500&idx=3&sn=14e5449d937cb2c16f087e195571b872
+- 2026-12-18 | 中金点睛 | 中金2027年度展望 | 印度尼西亚：政策稳定，执行待验证 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875500&idx=2&sn=ceedaa5941adb270389a79b7fb4de0d8
+- 2026-12-18 | 中金点睛 | 中金2027年度展望 | AIDC能源基建：寻找结构性增长机会 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875500&idx=1&sn=3f3f8300fa9776099538b072868cfac4
 - 2026-12-18 | 中国金融四十人论坛 | 新经济逐渐挑起增长大梁，内需何时跟上？ | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359563&idx=1&sn=a1d0459f2d76b751dd4540ab0c5223be
 - 2026-12-17 | 硅基观察Pro | Skydive 刚刷屏，Gemini Live Duplex 1 又来了！蚂蚁和西湖心辰上个月就开源了全双工世界模型 | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494920&idx=2&sn=cab70861b1f8030ce0f3550d40f5e3a3
 - 2026-12-17 | 硅基观察Pro | 4个月股价翻倍！Roblox成游戏界的“红果”了？ | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494920&idx=1&sn=2c4ea10427d4420a9a5053a46c413992
