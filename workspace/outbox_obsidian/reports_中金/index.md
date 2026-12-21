@@ -1,5 +1,14 @@
 # 研究源文章索引（新→旧）
 
+- 2026-12-21 | 硅谷科技评论 | 大模型公司在挖教授，拿大钱的教授在自己创业，融资溢价到底有多大？ | https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513390&idx=1&sn=b01cbe501690ea526650375004dda081
+- 2026-12-21 | 中金点睛 | 中金2027年度展望 | 船舶海工：板块盈利中枢抬升，关注更新替换与深海机会 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875673&idx=4&sn=f760e6b4fdcdf487e2cd66c359c564e6
+- 2026-12-21 | 中金点睛 | 中金：明年库存对经济增长的支撑能否延续？ | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875673&idx=3&sn=62f1d4f6c3bcd1cb20b789399c8e891d
+- 2026-12-21 | 中金点睛 | 中金 | 即时零售下半场：关注供给，效率致胜 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875673&idx=2&sn=e08345de3393cf0375b7e1b452856f95
+- 2026-12-21 | 中金点睛 | 中金：中美计入了多少AI预期？ | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875673&idx=1&sn=5ff42d8945509582580800766b433b8a
+- 2026-12-20 | 硅谷科技评论 | Irregular、Goodfire 各融 2 亿美元：核查模型的钱，来自被查的实验室 | https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513382&idx=1&sn=35e67a959479f080457751bdb0c1d5e4
+- 2026-12-20 | 中国金融四十人论坛 | 锐评 | 财政收入减速 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359574&idx=2&sn=009160941c2d62f0953ccbfa40cbf662
+- 2026-12-20 | 中国金融四十人论坛 | CF40研究 | 美国AI算力能够支持多少等效工作量 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359574&idx=1&sn=d8a71f26faddce5c3f6674e18d0a2dc9
+- 2026-12-20 | 晚点再听LaterCast | Grok Bot 做营销已经强到不止写文案，还能搭起增长团队丨Greg Isenberg | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489912&idx=1&sn=caecac6db92d48051547a128f5e264a8
 - 2026-12-19 | 中金点睛 | 一图读懂｜2027年油价 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875449&idx=1&sn=9fc1b0227b96aa822c841e8ec40914ab
 - 2026-12-18 | 晚点再听LaterCast | Lauren Tan谈AI自动化开发，以及工程师的工作该怎么变丨Matt Palmer | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489905&idx=1&sn=e4f0e3aaec77a65a2cb94433282619e8
 - 2026-12-18 | 远川研究所 | 从牧场到片场，火山引擎的下半场 | https://mp.weixin.qq.com/s?__biz=MzIwMDY2NTgwMA==&mid=2247528402&idx=1&sn=b335b54cd2977cc828b4f49a60bc331f

@@ -1,7 +1,115 @@
 {
-  "saved_at": "2026-12-20T20:30:30+08:00",
+  "saved_at": "2026-12-21T20:30:28+08:00",
   "count": 80,
   "articles": [
+    {
+      "feed": "硅谷科技评论",
+      "mode": "manual",
+      "title": "大模型公司在挖教授，拿大钱的教授在自己创业，融资溢价到底有多大？",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513390&idx=1&sn=b01cbe501690ea526650375004dda081",
+      "date": "2026-12-21 11:30",
+      "chars": 3817,
+      "img_count": 4,
+      "hit": [],
+      "id": "2247513390_1",
+      "no": 1
+    },
+    {
+      "feed": "中金点睛",
+      "mode": "keyword",
+      "title": "中金2027年度展望 | 船舶海工：板块盈利中枢抬升，关注更新替换与深海机会",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875673&idx=4&sn=f760e6b4fdcdf487e2cd66c359c564e6",
+      "date": "2026-12-21 07:54",
+      "chars": 46449,
+      "img_count": 124,
+      "hit": [],
+      "id": "2247875673_4",
+      "no": 2
+    },
+    {
+      "feed": "中金点睛",
+      "mode": "keyword",
+      "title": "中金：明年库存对经济增长的支撑能否延续？",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875673&idx=3&sn=62f1d4f6c3bcd1cb20b789399c8e891d",
+      "date": "2026-12-21 07:54",
+      "chars": 15516,
+      "img_count": 35,
+      "hit": [],
+      "id": "2247875673_3",
+      "no": 3
+    },
+    {
+      "feed": "中金点睛",
+      "mode": "keyword",
+      "title": "中金 | 即时零售下半场：关注供给，效率致胜",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875673&idx=2&sn=e08345de3393cf0375b7e1b452856f95",
+      "date": "2026-12-21 07:54",
+      "chars": 24955,
+      "img_count": 60,
+      "hit": [],
+      "id": "2247875673_2",
+      "no": 4
+    },
+    {
+      "feed": "中金点睛",
+      "mode": "keyword",
+      "title": "中金：中美计入了多少AI预期？",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875673&idx=1&sn=5ff42d8945509582580800766b433b8a",
+      "date": "2026-12-21 07:54",
+      "chars": 23859,
+      "img_count": 65,
+      "hit": [],
+      "id": "2247875673_1",
+      "no": 5
+    },
+    {
+      "feed": "中国金融四十人论坛",
+      "mode": "manual",
+      "title": "锐评 | 财政收入减速",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359574&idx=2&sn=009160941c2d62f0953ccbfa40cbf662",
+      "date": "2026-12-20 15:00",
+      "chars": 4426,
+      "img_count": 13,
+      "hit": [],
+      "id": "2686359574_2",
+      "no": 6
+    },
+    {
+      "feed": "中国金融四十人论坛",
+      "mode": "manual",
+      "title": "CF40研究 | 美国AI算力能够支持多少等效工作量",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359574&idx=1&sn=d8a71f26faddce5c3f6674e18d0a2dc9",
+      "date": "2026-12-20 15:00",
+      "chars": 7085,
+      "img_count": 17,
+      "hit": [],
+      "id": "2686359574_1",
+      "no": 7
+    },
+    {
+      "feed": "硅谷科技评论",
+      "mode": "manual",
+      "title": "Irregular、Goodfire 各融 2 亿美元：核查模型的钱，来自被查的实验室",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513382&idx=1&sn=35e67a959479f080457751bdb0c1d5e4",
+      "date": "2026-12-20 11:30",
+      "chars": 4939,
+      "img_count": 3,
+      "hit": [],
+      "id": "2247513382_1",
+      "no": 8
+    },
+    {
+      "feed": "晚点再听LaterCast",
+      "mode": "manual",
+      "title": "Grok Bot 做营销已经强到不止写文案，还能搭起增长团队丨Greg Isenberg",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489912&idx=1&sn=caecac6db92d48051547a128f5e264a8",
+      "date": "2026-12-20 09:00",
+      "chars": 4625,
+      "img_count": 3,
+      "hit": [],
+      "id": "2247489912_1",
+      "no": 9
+    },
     {
       "feed": "中金点睛",
       "mode": "keyword",
@@ -12,7 +120,7 @@
       "img_count": 6,
       "hit": [],
       "id": "2247875449_1",
-      "no": 1
+      "no": 10
     },
     {
       "feed": "晚点再听LaterCast",
@@ -24,7 +132,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247489905_1",
-      "no": 2
+      "no": 11
     },
     {
       "feed": "远川研究所",
@@ -36,7 +144,7 @@
       "img_count": 12,
       "hit": [],
       "id": "2247528402_1",
-      "no": 3
+      "no": 12
     },
     {
       "feed": "中国金融四十人论坛",
@@ -48,7 +156,7 @@
       "img_count": 16,
       "hit": [],
       "id": "2686359563_1",
-      "no": 4
+      "no": 13
     },
     {
       "feed": "中金点睛",
@@ -60,7 +168,7 @@
       "img_count": 9,
       "hit": [],
       "id": "2247875500_4",
-      "no": 5
+      "no": 14
     },
     {
       "feed": "中金点睛",
@@ -72,7 +180,7 @@
       "img_count": 23,
       "hit": [],
       "id": "2247875500_3",
-      "no": 6
+      "no": 15
     },
     {
       "feed": "中金点睛",
@@ -84,7 +192,7 @@
       "img_count": 19,
       "hit": [],
       "id": "2247875500_2",
-      "no": 7
+      "no": 16
     },
     {
       "feed": "中金点睛",
@@ -96,7 +204,7 @@
       "img_count": 26,
       "hit": [],
       "id": "2247875500_1",
-      "no": 8
+      "no": 17
     },
     {
       "feed": "晚点再听LaterCast",
@@ -108,7 +216,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247489898_1",
-      "no": 9
+      "no": 18
     },
     {
       "feed": "硅基观察Pro",
@@ -120,7 +228,7 @@
       "img_count": 5,
       "hit": [],
       "id": "2247494920_2",
-      "no": 10
+      "no": 19
     },
     {
       "feed": "硅基观察Pro",
@@ -132,7 +240,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247494920_1",
-      "no": 11
+      "no": 20
     },
     {
       "feed": "中国金融四十人论坛",
@@ -144,7 +252,7 @@
       "img_count": 2,
       "hit": [],
       "id": "2686359550_2",
-      "no": 12
+      "no": 21
     },
     {
       "feed": "中国金融四十人论坛",
@@ -156,7 +264,7 @@
       "img_count": 13,
       "hit": [],
       "id": "2686359550_1",
-      "no": 13
+      "no": 22
     },
     {
       "feed": "中金点睛",
@@ -168,43 +276,7 @@
       "img_count": 30,
       "hit": [],
       "id": "2247875219_4",
-      "no": 14
-    },
-    {
-      "feed": "中金点睛",
-      "mode": "keyword",
-      "title": "中金 | AI应用参考（8）：AI短剧——国内增长或面临岔路口，海外依然蓝海",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875219&idx=3&sn=035c42e576279338d5290434fdfec160",
-      "date": "2026-12-17 07:26",
-      "chars": 17066,
-      "img_count": 21,
-      "hit": [],
-      "id": "2247875219_3",
-      "no": 15
-    },
-    {
-      "feed": "中金点睛",
-      "mode": "keyword",
-      "title": "中金 • 全球金融科技 | 全球互联网券商投资手册：在周期中成长",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875219&idx=2&sn=80d8b5fa1fc3c8ea343ccc782a5a2a8c",
-      "date": "2026-12-17 07:26",
-      "chars": 24911,
-      "img_count": 28,
-      "hit": [],
-      "id": "2247875219_2",
-      "no": 16
-    },
-    {
-      "feed": "中金点睛",
-      "mode": "keyword",
-      "title": "CGI深度 | 劳动成本上升未必抑制创新——基于扩张性再分配视角的分析",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875219&idx=1&sn=d858184d442627afe5777b3795f72463",
-      "date": "2026-12-17 07:26",
-      "chars": 60475,
-      "img_count": 42,
-      "hit": [],
-      "id": "2247875219_1",
-      "no": 17
+      "no": 23
     },
     {
       "feed": "晚点再听LaterCast",
@@ -216,7 +288,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247489889_1",
-      "no": 18
+      "no": 24
     },
     {
       "feed": "远川研究所",
@@ -228,7 +300,7 @@
       "img_count": 22,
       "hit": [],
       "id": "2247528387_1",
-      "no": 19
+      "no": 25
     },
     {
       "feed": "硅基观察Pro",
@@ -240,7 +312,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247494890_1",
-      "no": 20
+      "no": 26
     },
     {
       "feed": "中国金融四十人论坛",
@@ -252,7 +324,7 @@
       "img_count": 17,
       "hit": [],
       "id": "2686359534_1",
-      "no": 21
+      "no": 27
     },
     {
       "feed": "硅谷科技评论",
@@ -264,19 +336,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247513375_1",
-      "no": 22
-    },
-    {
-      "feed": "中金点睛",
-      "mode": "keyword",
-      "title": "中金2027年度展望 | 零售美妆：聚焦情绪消费主线，静待景气修复",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875076&idx=4&sn=5a1c9cd5293119b6a8c91f70c62f03b7",
-      "date": "2026-12-16 07:25",
-      "chars": 23590,
-      "img_count": 24,
-      "hit": [],
-      "id": "2247875076_4",
-      "no": 23
+      "no": 28
     },
     {
       "feed": "晚点再听LaterCast",
@@ -288,7 +348,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247489880_1",
-      "no": 24
+      "no": 29
     },
     {
       "feed": "远川研究所",
@@ -300,7 +360,7 @@
       "img_count": 47,
       "hit": [],
       "id": "2247528385_1",
-      "no": 25
+      "no": 30
     },
     {
       "feed": "中国金融四十人论坛",
@@ -312,7 +372,7 @@
       "img_count": 17,
       "hit": [],
       "id": "2686359529_1",
-      "no": 26
+      "no": 31
     },
     {
       "feed": "硅基观察Pro",
@@ -324,7 +384,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247494885_1",
-      "no": 27
+      "no": 32
     },
     {
       "feed": "晚点再听LaterCast",
@@ -336,7 +396,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247489873_1",
-      "no": 28
+      "no": 33
     },
     {
       "feed": "远川研究所",
@@ -348,7 +408,7 @@
       "img_count": 13,
       "hit": [],
       "id": "2247528326_1",
-      "no": 29
+      "no": 34
     },
     {
       "feed": "中国金融四十人论坛",
@@ -360,7 +420,7 @@
       "img_count": 13,
       "hit": [],
       "id": "2686359519_2",
-      "no": 30
+      "no": 35
     },
     {
       "feed": "中国金融四十人论坛",
@@ -372,7 +432,7 @@
       "img_count": 4,
       "hit": [],
       "id": "2686359519_1",
-      "no": 31
+      "no": 36
     },
     {
       "feed": "硅基观察Pro",
@@ -384,7 +444,7 @@
       "img_count": 4,
       "hit": [],
       "id": "2247494880_1",
-      "no": 32
+      "no": 37
     },
     {
       "feed": "晚点再听LaterCast",
@@ -396,7 +456,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247489852_1",
-      "no": 33
+      "no": 38
     },
     {
       "feed": "饭统戴老板",
@@ -408,7 +468,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247495091_2",
-      "no": 34
+      "no": 39
     },
     {
       "feed": "饭统戴老板",
@@ -420,7 +480,7 @@
       "img_count": 18,
       "hit": [],
       "id": "2247495091_1",
-      "no": 35
+      "no": 40
     },
     {
       "feed": "远川研究所",
@@ -432,7 +492,7 @@
       "img_count": 14,
       "hit": [],
       "id": "2247528285_1",
-      "no": 36
+      "no": 41
     },
     {
       "feed": "中国金融四十人论坛",
@@ -444,7 +504,7 @@
       "img_count": 21,
       "hit": [],
       "id": "2686359500_1",
-      "no": 37
+      "no": 42
     },
     {
       "feed": "硅谷科技评论",
@@ -456,7 +516,7 @@
       "img_count": 4,
       "hit": [],
       "id": "2247513368_1",
-      "no": 38
+      "no": 43
     },
     {
       "feed": "晚点再听LaterCast",
@@ -468,7 +528,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247489847_1",
-      "no": 39
+      "no": 44
     },
     {
       "feed": "硅谷科技评论",
@@ -480,7 +540,7 @@
       "img_count": 7,
       "hit": [],
       "id": "2247513361_1",
-      "no": 40
+      "no": 45
     },
     {
       "feed": "晚点再听LaterCast",
@@ -492,31 +552,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247489840_1",
-      "no": 41
-    },
-    {
-      "feed": "中国金融四十人论坛",
-      "mode": "manual",
-      "title": "人工智能发展的宏观经济效应及其治理响应",
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359484&idx=2&sn=c40ec742db98a0b4ef8471fbd139aaf7",
-      "date": "2026-12-11 18:23",
-      "chars": 9628,
-      "img_count": 16,
-      "hit": [],
-      "id": "2686359484_2",
-      "no": 42
-    },
-    {
-      "feed": "中国金融四十人论坛",
-      "mode": "manual",
-      "title": "刘春航：金融业如何跨越生成式AI的可靠性鸿沟？",
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359484&idx=1&sn=2818d17b169e8ea33386f2e1cda33502",
-      "date": "2026-12-11 18:23",
-      "chars": 11068,
-      "img_count": 19,
-      "hit": [],
-      "id": "2686359484_1",
-      "no": 43
+      "no": 46
     },
     {
       "feed": "硅基观察Pro",
@@ -528,7 +564,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247494874_1",
-      "no": 44
+      "no": 47
     },
     {
       "feed": "硅谷科技评论",
@@ -540,7 +576,7 @@
       "img_count": 6,
       "hit": [],
       "id": "2247513357_1",
-      "no": 45
+      "no": 48
     },
     {
       "feed": "晚点再听LaterCast",
@@ -552,7 +588,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247489833_1",
-      "no": 46
+      "no": 49
     },
     {
       "feed": "硅基观察Pro",
@@ -564,7 +600,7 @@
       "img_count": 3,
       "hit": [],
       "id": "2247494869_1",
-      "no": 47
+      "no": 50
     },
     {
       "feed": "硅谷科技评论",
@@ -576,19 +612,7 @@
       "img_count": 6,
       "hit": [],
       "id": "2247513353_1",
-      "no": 48
-    },
-    {
-      "feed": "晚点再听LaterCast",
-      "mode": "manual",
-      "title": "谷歌研究掌门人：当AI接管初级工作，职场只剩两种稀缺能力丨Silicon Valley Girl",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489820&idx=1&sn=08db60970c92a4a2460c3e0c94392cd1",
-      "date": "2026-12-09 22:24",
-      "chars": 4843,
-      "img_count": 3,
-      "hit": [],
-      "id": "2247489820_1",
-      "no": 49
+      "no": 51
     },
     {
       "feed": "远川研究所",
@@ -600,7 +624,7 @@
       "img_count": 14,
       "hit": [],
       "id": "2247528246_1",
-      "no": 50
+      "no": 52
     },
     {
       "feed": "硅基观察Pro",
@@ -612,7 +636,7 @@
       "img_count": 11,
       "hit": [],
       "id": "2247494864_1",
-      "no": 51
+      "no": 53
     },
     {
       "feed": "硅谷科技评论",
@@ -624,7 +648,7 @@
       "img_count": 4,
       "hit": [],
       "id": "2247513348_1",
-      "no": 52
+      "no": 54
     },
     {
       "feed": "硅基观察Pro",
@@ -636,7 +660,7 @@
       "img_count": 5,
       "hit": [],
       "id": "2247494850_1",
-      "no": 53
+      "no": 55
     },
     {
       "feed": "远川研究所",
@@ -648,7 +672,7 @@
       "img_count": 11,
       "hit": [],
       "id": "2247528242_1",
-      "no": 54
+      "no": 56
     },
     {
       "feed": "硅基观察Pro",
@@ -660,7 +684,7 @@
       "img_count": 4,
       "hit": [],
       "id": "2247494839_1",
-      "no": 55
+      "no": 57
     },
     {
       "feed": "硅谷科技评论",
@@ -672,7 +696,7 @@
       "img_count": 4,
       "hit": [],
       "id": "2247513341_1",
-      "no": 56
+      "no": 58
     },
     {
       "feed": "远川研究所",
@@ -684,7 +708,7 @@
       "img_count": 12,
       "hit": [],
       "id": "2247528229_1",
-      "no": 57
+      "no": 59
     },
     {
       "feed": "远川研究所",
@@ -696,7 +720,7 @@
       "img_count": 17,
       "hit": [],
       "id": "2247528217_1",
-      "no": 58
+      "no": 60
     },
     {
       "feed": "硅谷科技评论",
@@ -708,7 +732,7 @@
       "img_count": 5,
       "hit": [],
       "id": "2247513334_1",
-      "no": 59
+      "no": 61
     },
     {
       "feed": "远川研究所",
@@ -720,7 +744,7 @@
       "img_count": 13,
       "hit": [],
       "id": "2247528215_1",
-      "no": 60
+      "no": 62
     },
     {
       "feed": "饭统戴老板",
@@ -732,7 +756,7 @@
       "img_count": 10,
       "hit": [],
       "id": "2247495058_1",
-      "no": 61
+      "no": 63
     },
     {
       "feed": "饭统戴老板",
@@ -744,19 +768,7 @@
       "img_count": 15,
       "hit": [],
       "id": "2247495057_1",
-      "no": 62
-    },
-    {
-      "feed": "硅谷科技评论",
-      "mode": "manual",
-      "title": "Anthropic 上市拿到 916 亿美元的同一周，钱在帮企业训练自己的模型",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513324&idx=1&sn=749f1a1e9f5c99c4957891d5b4dc59ba",
-      "date": "2026-11-22 11:30",
-      "chars": 6415,
-      "img_count": 4,
-      "hit": [],
-      "id": "2247513324_1",
-      "no": 63
+      "no": 64
     },
     {
       "feed": "饭统戴老板",
@@ -768,18 +780,6 @@
       "img_count": 11,
       "hit": [],
       "id": "2247495013_1",
-      "no": 64
-    },
-    {
-      "feed": "硅谷科技评论",
-      "mode": "manual",
-      "title": "亚马逊今年 8 笔全跟投，创业者去 re:Invent 该要什么？",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513318&idx=1&sn=6a96e3b76bd3e3e72c725cc3cfcf7a11",
-      "date": "2026-11-18 11:30",
-      "chars": 4856,
-      "img_count": 6,
-      "hit": [],
-      "id": "2247513318_1",
       "no": 65
     },
     {
