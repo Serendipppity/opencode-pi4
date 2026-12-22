@@ -14639,3 +14639,136 @@ push discord: 1 model: google/gemini-3.5-flash-lite
 同步未完成，跳过清理
 同步未完成，跳过清理
 同步未完成，跳过清理
+backup: [master 2c8f0c9] Auto-backup: 2026-12-22
+ 19 files changed, 4181 insertions(+), 164 deletions(-)
+ cr
+push: Connection closed by 20.205.243.160 port 443
+fatal: Could not read from remote r
+status saved: /home/pi/.cache/backup_status/git_backup.json
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+🖥️ **Pi 健康巡检** 2026-12-22 06:00
+
+❌ **Git**
+- ❌ 昨夜文件备份: push 失败 (2026-12-22)
+- ❌ 未提交变更: 1 | 领先远程: 1
+
+✅ **Syncthing**
+- ✅ systemd --user 服务: active
+- ✅ folder[pi-outbox]: state=idle (sendonly，待同步 68 项忽略)
+
+✅ **系统**
+- ✅ 温度: 38.0°C
+- ✅ 内存可用: 6424MB
+- ✅ 磁盘: 19.9%
+- ✅ load15: 0.91
+- ℹ️ uptime: 2天7h29m
+
+✅ **服务存活**
+- ✅ syncthing
+- ✅ kimaki
+- ✅ cron
+
+✅ **模型清单**
+- providers: google, opencode-go | 默认模型: gemini-flash-lite-latest
+- - **brief**: `gemini-3.5-flash-lite` → fb: `gemini-2.5-flash`
+- - **cavecrew-builder、cavecrew-investigator、cavecrew-reviewer、xiabao、xiatiao**: `ox-alpha-free`
+
+❌ **网络**
+- ✅ 内网网关(192.168.1.100): 平均 0.5ms
+- ✅ 国内公网(baidu.com): DNS+TLS 71ms
+- ❌ 墙外(google 204): HTTP 超时 (4775ms)
+
+❌ **Gemini API**
+- ❌ gemini-3.5-flash-lite HTTP 超时 (6066ms)
+[Network Error] (1/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1127)')))
+[Network Error] (2/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1127)')))
+[Network Error] (3/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1127)')))
+[Network Error] (4/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1127)')))
+[Network Error] (5/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1127)')))
+通知发送失败
+push discord summary: 1
+[Network Error] (1/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1127)')))
+[Network Error] (2/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1127)')))
+[Network Error] (3/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1127)')))
+[Network Error] (4/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1127)')))
+[Network Error] (5/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1127)')))
+通知发送失败
+push discord alert: 1
+同步未完成，跳过清理
+同步未完成，跳过清理
+[+] RAW RSS 底稿: /home/pi/agent-workspace/outbox_obsidian/news_archives/raw_rss_2026-12-22_0800.md | LLM 材料 54999 字符
+MD_LEN: 8482 GEN_OK: True MODEL: google/gemini-3.5-flash-lite
+format: OK
+HTML_LEN: 28454
+[+] 最终版留底: /home/pi/agent-workspace/outbox_obsidian/news_archives/brief_final_2026-12-22_0802_早.{md,html}
+token fail
+push wechat: 1
+[!] 推送失败，不记账，下次补发可重推
+✅ Part 1/5
+✅ Part 2/5
+✅ Part 3/5
+✅ Part 4/5
+✅ Part 5/5
+[+] 已推送 5/5 条消息到 Discord
+push discord: 0 model: google/gemini-3.5-flash-lite
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+[+] RAW RSS 底稿: /home/pi/agent-workspace/outbox_obsidian/news_archives/raw_rss_2026-12-22_1200.md | LLM 材料 59800 字符
+[!] opencode 诊断: model=默认(brief.md) returncode=1 stdout_len=0 stderr尾: [0m > brief · gemini-3.5-flash-lite [0m [91m[1mError: [0mRequests ending with a model turn are not supported. 
+[!] 第1次尝试未通过: 缺分区 ## 核心要闻；缺分区 ## 国际风云；缺分区 ## 财经速递；缺分区 ## 科技前沿；缺分区 ## 国内要闻；条数不足(需20条，少于18判失败)
+[!] 30s 退避后重试
+MD_LEN: 9046 GEN_OK: True MODEL: google/gemini-3.5-flash-lite
+format: OK
+HTML_LEN: 28974
+[+] 最终版留底: /home/pi/agent-workspace/outbox_obsidian/news_archives/brief_final_2026-12-22_1205_午.{md,html}
+token fail
+push wechat: 1
+[!] 推送失败，不记账，下次补发可重推
+✅ Part 1/6
+✅ Part 2/6
+✅ Part 3/6
+✅ Part 4/6
+✅ Part 5/6
+✅ Part 6/6
+[+] 已推送 6/6 条消息到 Discord
+push discord: 0 model: google/gemini-3.5-flash-lite
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+正在拉取最新持仓与净值数据...
+✅ 理财日报已推送 money 频道（5 只产品）
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+Traceback (most recent call last):
+  File "/home/pi/wechat-agent/jobs/news_brief.py", line 90, in <module>
+    p1 = subprocess.run(['python3', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'parse_rss.py'),
+        '--out', raw_path],
+        cwd='/home/pi/agent-workspace', capture_output=True, text=True, timeout=240, env=env)
+  File "/usr/lib/python3.14/subprocess.py", line 557, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/subprocess.py", line 1221, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/subprocess.py", line 2154, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/subprocess.py", line 1268, in _check_timeout
+    raise TimeoutExpired(
+    ...<2 lines>...
+            stderr=b''.join(stderr_seq) if stderr_seq else None)
+subprocess.TimeoutExpired: Command '['python3', '/home/pi/wechat-agent/jobs/parse_rss.py', '--out', '/home/pi/agent-workspace/outbox_obsidian/news_archives/raw_rss_2026-12-22_2030.md']' timed out after 240 seconds
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理

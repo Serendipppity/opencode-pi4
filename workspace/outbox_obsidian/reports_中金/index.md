@@ -1,5 +1,10 @@
 # 研究源文章索引（新→旧）
 
+- 2026-12-21 | 远川研究所 | 奔驰抢回技术时差 | https://mp.weixin.qq.com/s?__biz=MzIwMDY2NTgwMA==&mid=2247528441&idx=2&sn=f23615551c4adee64ec6b3c4c3c0ad08
+- 2026-12-21 | 远川研究所 | AI的需求到底在哪里？ | https://mp.weixin.qq.com/s?__biz=MzIwMDY2NTgwMA==&mid=2247528441&idx=1&sn=cac4cf5e2891910c88c97436b1eee888
+- 2026-12-21 | 中国金融四十人论坛 | 对比两次债市冲击，当前理财行业困境何解 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359581&idx=1&sn=d85ec4f85daea856c6b571ef5a44a98e
+- 2026-12-21 | 硅基观察Pro | 一个半月暴涨115%！卖广告的AppLovin，成了美股最猛AI黑马 | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494932&idx=1&sn=5d45105832be8e8d127bac3f41e7951d
+- 2026-12-21 | 硅基观察Pro | 梁文锋开始做VC，四个月连投三家机器人公司 | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494927&idx=1&sn=70a9907c26795217a9bac844d97d29ec
 - 2026-12-21 | 硅谷科技评论 | 大模型公司在挖教授，拿大钱的教授在自己创业，融资溢价到底有多大？ | https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513390&idx=1&sn=b01cbe501690ea526650375004dda081
 - 2026-12-21 | 中金点睛 | 中金2027年度展望 | 船舶海工：板块盈利中枢抬升，关注更新替换与深海机会 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875673&idx=4&sn=f760e6b4fdcdf487e2cd66c359c564e6
 - 2026-12-21 | 中金点睛 | 中金：明年库存对经济增长的支撑能否延续？ | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875673&idx=3&sn=62f1d4f6c3bcd1cb20b789399c8e891d
