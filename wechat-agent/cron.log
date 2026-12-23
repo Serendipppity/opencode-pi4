@@ -14772,3 +14772,129 @@ subprocess.TimeoutExpired: Command '['python3', '/home/pi/wechat-agent/jobs/pars
 同步未完成，跳过清理
 同步未完成，跳过清理
 同步未完成，跳过清理
+backup: [master e58ba5b] Auto-backup: 2026-12-23
+ 13 files changed, 2551 insertions(+), 117 deletions(-)
+ cr
+push: Connection closed by 20.205.243.160 port 443
+fatal: Could not read from remote r
+status saved: /home/pi/.cache/backup_status/git_backup.json
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+🖥️ **Pi 健康巡检** 2026-12-23 06:00
+
+❌ **Git**
+- ❌ 昨夜文件备份: push 失败 (2026-12-23)
+- ❌ 未提交变更: 1 | 领先远程: 2
+
+✅ **Syncthing**
+- ✅ systemd --user 服务: active
+- ✅ folder[pi-outbox]: state=idle (sendonly，待同步 68 项忽略)
+
+✅ **系统**
+- ✅ 温度: 38.0°C
+- ✅ 内存可用: 6260MB
+- ✅ 磁盘: 20.0%
+- ✅ load15: 0.89
+- ℹ️ uptime: 3天7h29m
+
+✅ **服务存活**
+- ✅ syncthing
+- ✅ kimaki
+- ✅ cron
+
+✅ **模型清单**
+- providers: google, opencode-go | 默认模型: gemini-flash-lite-latest
+- - **brief**: `gemini-3.5-flash-lite` → fb: `gemini-2.5-flash`
+- - **cavecrew-builder、cavecrew-investigator、cavecrew-reviewer、xiabao、xiatiao**: `ox-alpha-free`
+
+❌ **网络**
+- ✅ 内网网关(192.168.1.100): 平均 0.6ms
+- ✅ 国内公网(baidu.com): DNS+TLS 57ms
+- ❌ 墙外(google 204): HTTP 超时 (3590ms)
+
+❌ **Gemini API**
+- ❌ gemini-3.5-flash-lite HTTP 超时 (3482ms)
+[Network Error] (1/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1127)')))
+[Network Error] (2/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1127)')))
+[Network Error] (3/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1127)')))
+[Network Error] (4/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1127)')))
+[Network Error] (5/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1127)')))
+通知发送失败
+push discord summary: 1
+[Network Error] (1/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1127)')))
+[Network Error] (2/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1127)')))
+[Network Error] (3/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1127)')))
+[Network Error] (4/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1127)')))
+[Network Error] (5/5): HTTPSConnectionPool(host='discord.com', port=443): Max retries exceeded with url: /api/v10/channels/1483731735131848747/messages (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1127)')))
+通知发送失败
+push discord alert: 1
+同步未完成，跳过清理
+同步未完成，跳过清理
+[+] RAW RSS 底稿: /home/pi/agent-workspace/outbox_obsidian/news_archives/raw_rss_2026-12-23_0800.md | LLM 材料 54796 字符
+MD_LEN: 9339 GEN_OK: True MODEL: google/gemini-3.5-flash-lite
+format: OK
+HTML_LEN: 29271
+[+] 最终版留底: /home/pi/agent-workspace/outbox_obsidian/news_archives/brief_final_2026-12-23_0802_早.{md,html}
+token fail
+push wechat: 1
+[!] 推送失败，不记账，下次补发可重推
+✅ Part 1/6
+✅ Part 2/6
+✅ Part 3/6
+✅ Part 4/6
+✅ Part 5/6
+✅ Part 6/6
+[+] 已推送 6/6 条消息到 Discord
+push discord: 0 model: google/gemini-3.5-flash-lite
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+[+] RAW RSS 底稿: /home/pi/agent-workspace/outbox_obsidian/news_archives/raw_rss_2026-12-23_1200.md | LLM 材料 56121 字符
+MD_LEN: 8647 GEN_OK: True MODEL: google/gemini-3.5-flash-lite
+format: OK
+HTML_LEN: 28460
+[+] 最终版留底: /home/pi/agent-workspace/outbox_obsidian/news_archives/brief_final_2026-12-23_1203_午.{md,html}
+token fail
+push wechat: 1
+[!] 推送失败，不记账，下次补发可重推
+✅ Part 1/5
+✅ Part 2/5
+✅ Part 3/5
+✅ Part 4/5
+✅ Part 5/5
+[+] 已推送 5/5 条消息到 Discord
+push discord: 0 model: google/gemini-3.5-flash-lite
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+正在拉取最新持仓与净值数据...
+✅ 理财日报已推送 money 频道（5 只产品）
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+[+] RAW RSS 底稿: /home/pi/agent-workspace/outbox_obsidian/news_archives/raw_rss_2026-12-23_2030.md | LLM 材料 56861 字符
+MD_LEN: 8331 GEN_OK: True MODEL: google/gemini-3.5-flash-lite
+format: OK
+HTML_LEN: 28287
+[+] 最终版留底: /home/pi/agent-workspace/outbox_obsidian/news_archives/brief_final_2026-12-23_2034_晚.{md,html}
+token fail
+push wechat: 1
+[!] 推送失败，不记账，下次补发可重推
+✅ Part 1/5
+✅ Part 2/5
+✅ Part 3/5
+✅ Part 4/5
+✅ Part 5/5
+[+] 已推送 5/5 条消息到 Discord
+push discord: 0 model: google/gemini-3.5-flash-lite
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理
+同步未完成，跳过清理

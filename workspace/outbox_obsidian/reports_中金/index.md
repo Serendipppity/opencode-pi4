@@ -1,5 +1,18 @@
 # 研究源文章索引（新→旧）
 
+- 2026-12-23 | 硅谷科技评论 | CES 2027｜逛完三天展，我们想请你吃顿烧烤 | https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513396&idx=1&sn=3f4c955c2d7652e540776087c3317a9b
+- 2026-12-23 | 中金点睛 | 中金 | 美国关税再梳理：历史演变与新301 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875920&idx=3&sn=95b8d31aad2d95224a58cbffd542ca01
+- 2026-12-23 | 中金点睛 | 中金 | 科技消费系列：从AI NAS到Home Agent | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875920&idx=2&sn=e7dd9f52118f4fa0537d35d3ada852b4
+- 2026-12-23 | 中金点睛 | 会议预告 | CGI公开讲座：美元与国际货币体系 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875920&idx=1&sn=72d20719eece2d8dc7126402a98e8a4b
+- 2026-12-22 | 远川研究所 | 算力阶级 | https://mp.weixin.qq.com/s?__biz=MzIwMDY2NTgwMA==&mid=2247528458&idx=1&sn=438947a3b1b1d5409a38aeeb9ad08584
+- 2026-12-22 | 晚点再听LaterCast | Claude Opus 5.6 是我用过的最令人困惑的 AI丨Matthew Berman | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489936&idx=1&sn=dd6d50110c4d59ca85fbf1a96573e157
+- 2026-12-22 | 硅基观察Pro | 英伟达份额跌至50%，OpenAI换帅！硅谷顶级投资人对2027年AI的20个疯狂预测 | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494941&idx=1&sn=3404d52d2c36f792f684fb1c88056fa1
+- 2026-12-22 | 中国金融四十人论坛 | 锐评 | 美国火线收紧AI产业链出口管制的含义 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359584&idx=1&sn=3a9adba9c4763f60cf080cb69493b8fa
+- 2026-12-22 | 中金点睛 | 中金2027年度展望 | 海外消费：分化与韧性 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875767&idx=4&sn=28d720f9fc26140d4c2e4e066ad1220c
+- 2026-12-22 | 中金点睛 | 中金2027年度展望 | 欧洲：波动中的复苏 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875767&idx=3&sn=57880801afb51e0dc1478b31cbc9a4f8
+- 2026-12-22 | 中金点睛 | 中金 | 银行：寻找基本面与资金面双稳的“安全资产” | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875767&idx=2&sn=464f28bb3a9515bba73f86a188699449
+- 2026-12-22 | 中金点睛 | 中金：美联储会重蹈2018年的覆辙吗？ | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875767&idx=1&sn=214ba55a80299606223d6682c30bba00
+- 2026-12-21 | 晚点再听LaterCast | 你只需要这一个 Grok Bot 教程丨Jay E | RoboNuggets | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489924&idx=1&sn=c7e169ea964f2286e23eae8777468f2d
 - 2026-12-21 | 远川研究所 | 奔驰抢回技术时差 | https://mp.weixin.qq.com/s?__biz=MzIwMDY2NTgwMA==&mid=2247528441&idx=2&sn=f23615551c4adee64ec6b3c4c3c0ad08
 - 2026-12-21 | 远川研究所 | AI的需求到底在哪里？ | https://mp.weixin.qq.com/s?__biz=MzIwMDY2NTgwMA==&mid=2247528441&idx=1&sn=cac4cf5e2891910c88c97436b1eee888
 - 2026-12-21 | 中国金融四十人论坛 | 对比两次债市冲击，当前理财行业困境何解 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359581&idx=1&sn=d85ec4f85daea856c6b571ef5a44a98e
