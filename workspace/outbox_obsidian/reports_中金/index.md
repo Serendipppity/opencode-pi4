@@ -1,5 +1,15 @@
 # 研究源文章索引（新→旧）
 
+- 2026-12-24 | 中金点睛 | 中金2027年度展望 | 工控：看好AI扩产、机器人放量与盈利修复 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247876024&idx=3&sn=9647aa61f8ffd68adb2be7eb12c0c017
+- 2026-12-24 | 中金点睛 | 中金2027年度展望 | 纺织服装珠宝：服饰品牌格局优化，纺织制造盈利修复 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247876024&idx=2&sn=610ead319f21bda9db3ae0649ffb5b25
+- 2026-12-24 | 中金点睛 | 中金2027年度展望 | 证券：疾风劲草 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247876024&idx=1&sn=9e305d6beedf5e32d2941a43708f87b8
+- 2026-12-23 | 中金点睛 | AI投研灵感集 Vol.01｜宏观周报 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875919&idx=1&sn=32200d3972ca3f3bebf55923c00f71b6
+- 2026-12-23 | 远川研究所 | 卖遍全世界后，中国品牌的下一道考题 | https://mp.weixin.qq.com/s?__biz=MzIwMDY2NTgwMA==&mid=2247528460&idx=1&sn=4175ad0589224e6c27eb901ccfccbf43
+- 2026-12-23 | 中国金融四十人论坛 | 债市不会重演2022，保险资管需回归资负匹配本源 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359605&idx=1&sn=35e31243fb2a69a0cb5cd4c762b27cda
+- 2026-12-23 | 硅基观察Pro | 当Token变成“新石油”，百度在AI云上“造”了一座交易所 | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494967&idx=1&sn=6cd3bca78b6b6a8ffde3694f599f036d
+- 2026-12-23 | 硅基观察Pro | 两年暴涨190%！AI时代，一猴难求？ | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494966&idx=1&sn=a5b7bbbfaa2c4e875fa66bb16d3b4bea
+- 2026-12-23 | 晚点再听LaterCast | 当所有人都在做个人 Agent，Teamily 想把一家公司装进群聊 | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489943&idx=1&sn=6c36765837d470dc6a1b65d88d42c90e
+- 2026-12-23 | 硅基观察Pro | “大睡理论”火了！保重身体，坐等AI进化 | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494954&idx=1&sn=353510d592945e8fa1ef0902ac3beb8b
 - 2026-12-23 | 硅谷科技评论 | CES 2027｜逛完三天展，我们想请你吃顿烧烤 | https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513396&idx=1&sn=3f4c955c2d7652e540776087c3317a9b
 - 2026-12-23 | 中金点睛 | 中金 | 美国关税再梳理：历史演变与新301 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875920&idx=3&sn=95b8d31aad2d95224a58cbffd542ca01
 - 2026-12-23 | 中金点睛 | 中金 | 科技消费系列：从AI NAS到Home Agent | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247875920&idx=2&sn=e7dd9f52118f4fa0537d35d3ada852b4
