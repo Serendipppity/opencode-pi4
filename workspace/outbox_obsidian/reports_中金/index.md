@@ -1,5 +1,14 @@
 # 研究源文章索引（新→旧）
 
+- 2026-12-25 | 中金点睛 | 中金 | Visa&Mastercard：全球支付双巨头深度拆解与未来变局 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247876129&idx=4&sn=c20c5ce5597e0fb675c2d4e38d3c5bf6
+- 2026-12-25 | 中金点睛 | 中金2027年度展望 | 基本面量化：红利为锚，多维掘金 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247876129&idx=3&sn=d039692fadf30a1570f5951908ea5ae3
+- 2026-12-25 | 中金点睛 | 中金2027年度展望 | 农林牧渔：乘周期，创新局 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247876129&idx=2&sn=280c5915614b2873005248ffeb1baf3b
+- 2026-12-25 | 中金点睛 | 中金2027年度展望 | 食品饮料：白酒梯次修复，大众品价值回归 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247876129&idx=1&sn=a0dbed39c267c1bd7d5442503f03790d
+- 2026-12-24 | 中国金融四十人论坛 | 刘元春：美国AI市场阶段性调整有其必然性，会否“硬崩盘”尚不能下定论 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359616&idx=1&sn=767ac21744ac821b55b338de74eea753
+- 2026-12-24 | 远川研究所 | 中国企业全球化落地的下一页 | https://mp.weixin.qq.com/s?__biz=MzIwMDY2NTgwMA==&mid=2247528461&idx=1&sn=8445fe14a8e8ca801f7855a56267b5d3
+- 2026-12-24 | 晚点再听LaterCast | Google X 创始人：AI时代三大商业机遇丨Silicon Valley Girl | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489950&idx=1&sn=92a8c9d60d1a1be0f86ec05d66d2b9f4
+- 2026-12-24 | 硅基观察Pro | 3个月拿下13万家餐厅，AI外卖偷家“美团” | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494988&idx=1&sn=0aa44475f619065948ecacd613d290c6
+- 2026-12-24 | 硅基观察Pro | 绷不住了，AI大厂也信玄学了 | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494982&idx=1&sn=6597bef0fed6de9400660be341df6fec
 - 2026-12-24 | 中金点睛 | 中金2027年度展望 | 工控：看好AI扩产、机器人放量与盈利修复 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247876024&idx=3&sn=9647aa61f8ffd68adb2be7eb12c0c017
 - 2026-12-24 | 中金点睛 | 中金2027年度展望 | 纺织服装珠宝：服饰品牌格局优化，纺织制造盈利修复 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247876024&idx=2&sn=610ead319f21bda9db3ae0649ffb5b25
 - 2026-12-24 | 中金点睛 | 中金2027年度展望 | 证券：疾风劲草 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247876024&idx=1&sn=9e305d6beedf5e32d2941a43708f87b8
