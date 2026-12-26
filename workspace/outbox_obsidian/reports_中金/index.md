@@ -1,5 +1,10 @@
 # 研究源文章索引（新→旧）
 
+- 2026-12-25 | 晚点再听LaterCast | Claude Code 创造者：未来写软件最多的人，可能不是程序员丨Lex Fridman | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489959&idx=1&sn=aa9c2ab80947898390e9bfd4012fe84f
+- 2026-12-25 | 硅基观察Pro | 又一家70亿美金独角兽！给AI做搜索，一门被低估的超级生意 | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247495011&idx=1&sn=ae286fbcf301134256397283b1105096
+- 2026-12-25 | 中国金融四十人论坛 | CF40面向在读博士招募青年研究员（非全职） | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359637&idx=2&sn=e4cbc4326fba49f42ea1cbf559c44932
+- 2026-12-25 | 中国金融四十人论坛 | 本轮债市波动的成因、影响与应对建议 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359637&idx=1&sn=06681a2212c10a65727235f5c2667668
+- 2026-12-25 | 硅基观察Pro | Anthropic启动“巴拿马计划”，销毁纸质书 | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247495004&idx=1&sn=b3f467cf55cacb91d1c3bd227b77ef78
 - 2026-12-25 | 中金点睛 | 中金 | Visa&Mastercard：全球支付双巨头深度拆解与未来变局 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247876129&idx=4&sn=c20c5ce5597e0fb675c2d4e38d3c5bf6
 - 2026-12-25 | 中金点睛 | 中金2027年度展望 | 基本面量化：红利为锚，多维掘金 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247876129&idx=3&sn=d039692fadf30a1570f5951908ea5ae3
 - 2026-12-25 | 中金点睛 | 中金2027年度展望 | 农林牧渔：乘周期，创新局 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247876129&idx=2&sn=280c5915614b2873005248ffeb1baf3b
