@@ -1,5 +1,8 @@
 # 研究源文章索引（新→旧）
 
+- 2026-12-27 | 远川研究所 | 车企靠出口解决KPI | https://mp.weixin.qq.com/s?__biz=MzIwMDY2NTgwMA==&mid=2247528488&idx=1&sn=0d0fa25865dceae6502c6a6a9674617d
+- 2026-12-27 | 硅谷科技评论 | 羲禾科技九个月赚 4.18 亿元，经营现金流却是负的：光互连公司卖得越多，两头垫得越多 | https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513403&idx=1&sn=e2b48533816190b63ee607444f8712af
+- 2026-12-26 | 晚点再听LaterCast | 他19岁做出第一款AI剪辑App，每天收入2万美元丨Starter Story | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489964&idx=1&sn=6a53f787d1894b86cfe80e4395cc7b03
 - 2026-12-25 | 晚点再听LaterCast | Claude Code 创造者：未来写软件最多的人，可能不是程序员丨Lex Fridman | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489959&idx=1&sn=aa9c2ab80947898390e9bfd4012fe84f
 - 2026-12-25 | 硅基观察Pro | 又一家70亿美金独角兽！给AI做搜索，一门被低估的超级生意 | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247495011&idx=1&sn=ae286fbcf301134256397283b1105096
 - 2026-12-25 | 中国金融四十人论坛 | CF40面向在读博士招募青年研究员（非全职） | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359637&idx=2&sn=e4cbc4326fba49f42ea1cbf559c44932
