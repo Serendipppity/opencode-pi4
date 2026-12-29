@@ -1,5 +1,15 @@
 # 研究源文章索引（新→旧）
 
+- 2026-12-28 | 硅基观察Pro | 4天暴涨341%，转头一天狂跌43%！港股的AI妖股现原形了 | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247495035&idx=1&sn=e16fe6ce90127594e5fe12071533b406
+- 2026-12-28 | 硅基观察Pro | 2026年扎堆上市的AI公司，要迎来集体解禁了 | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247495038&idx=1&sn=b985829237f694ffe8eae7f4d8dc90f5
+- 2026-12-28 | 中国金融四十人论坛 | 展望2027经济新变局，CF40研究即将开启系列会议 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359702&idx=2&sn=6e863c19bf32fa5e77f4f4ad617f330c
+- 2026-12-28 | 中国金融四十人论坛 | 杨斌：不是AI+，而应该是AI次方 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359702&idx=1&sn=e61db1562a58234d3427482ca4053b8d
+- 2026-12-28 | 中金点睛 | 中金2027年度展望｜建材：存量守供给、控成本，增量拓出海、促升级 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247876297&idx=4&sn=5acb1d1280563bfc75d6c17ac01896ff
+- 2026-12-28 | 中金点睛 | 中金2027年度展望｜交运：继续配置全球供应链安全标的 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247876297&idx=3&sn=d857dd85c3a944569de485ba1e4ede7b
+- 2026-12-28 | 中金点睛 | 中金2027年度展望｜“固收+”基金：得中低波者得天下 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247876297&idx=2&sn=484561ce2bf3a586144908e12b869847
+- 2026-12-28 | 中金点睛 | 中金：开年后该如何配置？ | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247876297&idx=1&sn=bf306903fe7b54fce12c9902d6da9ffd
+- 2026-12-27 | 中国金融四十人论坛 | 锐评 | 11月工业企业利润：AI链之外几无增长 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359667&idx=2&sn=2f64576112dfe95ab060f7ca76d00c45
+- 2026-12-27 | 中国金融四十人论坛 | CF40研究 | 这一年——2026 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359667&idx=1&sn=2f8d6391820dfcb2570a692927f66fec
 - 2026-12-27 | 远川研究所 | 车企靠出口解决KPI | https://mp.weixin.qq.com/s?__biz=MzIwMDY2NTgwMA==&mid=2247528488&idx=1&sn=0d0fa25865dceae6502c6a6a9674617d
 - 2026-12-27 | 硅谷科技评论 | 羲禾科技九个月赚 4.18 亿元，经营现金流却是负的：光互连公司卖得越多，两头垫得越多 | https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513403&idx=1&sn=e2b48533816190b63ee607444f8712af
 - 2026-12-26 | 晚点再听LaterCast | 他19岁做出第一款AI剪辑App，每天收入2万美元丨Starter Story | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489964&idx=1&sn=6a53f787d1894b86cfe80e4395cc7b03
