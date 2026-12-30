@@ -1,5 +1,14 @@
 # 研究源文章索引（新→旧）
 
+- 2026-12-29 | 硅基观察Pro | AI蓝领火了！36家公司干出5家独角兽，老师傅的饭碗也不稳了 | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247495054&idx=1&sn=618e930f89a6bfc7ce377c6d50b3324c
+- 2026-12-29 | 硅基观察Pro | AI行业的第一批明星公司，正在退场 | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247495046&idx=1&sn=94b311a388dde22b59fb89ec1f0a8336
+- 2026-12-29 | 远川研究所 | 音乐软件快见顶了，听歌的人还没有 | https://mp.weixin.qq.com/s?__biz=MzIwMDY2NTgwMA==&mid=2247528515&idx=1&sn=ea6d202b8329f39a3d36d4fae327d184
+- 2026-12-29 | 晚点再听LaterCast | 前Siri负责人讲清2027 Personal Agents：Instinct、Grok Bot、Duet有何不同 | Josh Elman | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489992&idx=1&sn=40a43aa158781c47c8585557610e53d0
+- 2026-12-29 | 中金点睛 | 中金｜食饮功能化系列三：中国蛋白质的两个新方向 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247876423&idx=3&sn=116ca02bd9900f657d810bef46041de5
+- 2026-12-29 | 中金点睛 | 中金2027年度展望｜理财行业：行缓而不休 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247876423&idx=2&sn=48e5c2b9930ecf6b5cff54814d343fbf
+- 2026-12-29 | 中金点睛 | 中金｜消费：从“China Haul”看中国品牌全球化新起点 | https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA==&mid=2247876423&idx=1&sn=97436bc0144015fb4a1544400cff3c40
+- 2026-12-28 | 远川研究所 | 可隆的增长，藏在取舍之间 | https://mp.weixin.qq.com/s?__biz=MzIwMDY2NTgwMA==&mid=2247528493&idx=1&sn=b980b00a21886ad6d7278dc0d7d8a44f
+- 2026-12-28 | 晚点再听LaterCast | Claude Founder House: 创业公司的未来发展方向丨Claude | https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489983&idx=1&sn=259308ea09f73b53a46f873461e45563
 - 2026-12-28 | 硅基观察Pro | 4天暴涨341%，转头一天狂跌43%！港股的AI妖股现原形了 | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247495035&idx=1&sn=e16fe6ce90127594e5fe12071533b406
 - 2026-12-28 | 硅基观察Pro | 2026年扎堆上市的AI公司，要迎来集体解禁了 | https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247495038&idx=1&sn=b985829237f694ffe8eae7f4d8dc90f5
 - 2026-12-28 | 中国金融四十人论坛 | 展望2027经济新变局，CF40研究即将开启系列会议 | https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359702&idx=2&sn=6e863c19bf32fa5e77f4f4ad617f330c
